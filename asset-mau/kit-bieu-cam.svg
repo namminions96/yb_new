@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 820" width="1240" height="820">
+  <title>Kit biểu cảm — mắt, mí, lông mày, miệng (dùng chung cho mọi nhân vật)</title>
+  <style>
+    .lbl{font-family:'Be Vietnam Pro',Arial,sans-serif;font-size:13px;fill:#8FA69C}
+    .hdr{font-family:'Oswald',Arial,sans-serif;font-size:17px;fill:#F7BC40;letter-spacing:.08em}
+    .cell{fill:#16211E;stroke:#2A3A33;stroke-width:1.5;rx:6}
+  </style>
+  <defs>
+    <!-- ===== MẮT NGƯỜI: tròng trắng + con ngươi + mí ===== -->
+    <symbol id="eye_base" viewBox="0 0 120 90">
+      <ellipse cx="34" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <circle cx="38" cy="48" r="10.5" fill="#2A2320"/>
+      <circle cx="82" cy="48" r="10.5" fill="#2A2320"/>
+      <circle cx="42" cy="43" r="3.8" fill="#FFFFFF"/>
+      <circle cx="86" cy="43" r="3.8" fill="#FFFFFF"/>
+    </symbol>
+    <symbol id="eye_angry" viewBox="0 0 120 90">
+      <ellipse cx="34" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <circle cx="40" cy="50" r="10.5" fill="#2A2320"/>
+      <circle cx="80" cy="50" r="10.5" fill="#2A2320"/>
+      <path d="M8,20 L56,34 L56,46 L8,32 Z" fill="#3A2A22"/>
+      <path d="M112,20 L64,34 L64,46 L112,32 Z" fill="#3A2A22"/>
+    </symbol>
+    <symbol id="eye_worry" viewBox="0 0 120 90">
+      <ellipse cx="34" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <circle cx="36" cy="52" r="9.5" fill="#2A2320"/>
+      <circle cx="84" cy="52" r="9.5" fill="#2A2320"/>
+      <path d="M8,36 L56,20 L56,32 L8,48 Z" fill="#3A2A22"/>
+      <path d="M112,36 L64,20 L64,32 L112,48 Z" fill="#3A2A22"/>
+    </symbol>
+    <symbol id="eye_wide" viewBox="0 0 120 90">
+      <ellipse cx="34" cy="45" rx="28" ry="33" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="28" ry="33" fill="#FFFFFF"/>
+      <circle cx="34" cy="45" r="8" fill="#2A2320"/>
+      <circle cx="86" cy="45" r="8" fill="#2A2320"/>
+      <circle cx="37" cy="41" r="3" fill="#FFFFFF"/>
+      <circle cx="89" cy="41" r="3" fill="#FFFFFF"/>
+    </symbol>
+    <symbol id="eye_squint" viewBox="0 0 120 90">
+      <path d="M9,46 q25,-20 50,0 q-25,26 -50,0 Z" fill="#FFFFFF"/>
+      <path d="M61,46 q25,-20 50,0 q-25,26 -50,0 Z" fill="#FFFFFF"/>
+      <circle cx="36" cy="48" r="8" fill="#2A2320"/>
+      <circle cx="84" cy="48" r="8" fill="#2A2320"/>
+    </symbol>
+    <symbol id="eye_closed" viewBox="0 0 120 90">
+      <path d="M12,48 q22,-20 44,0" stroke="#2A2320" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M64,48 q22,-20 44,0" stroke="#2A2320" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="eye_side" viewBox="0 0 120 90">
+      <ellipse cx="34" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <circle cx="51" cy="48" r="10.5" fill="#2A2320"/>
+      <circle cx="99" cy="48" r="10.5" fill="#2A2320"/>
+      <circle cx="55" cy="43" r="3.6" fill="#FFFFFF"/>
+      <circle cx="103" cy="43" r="3.6" fill="#FFFFFF"/>
+    </symbol>
+    <symbol id="eye_smug" viewBox="0 0 120 90">
+      <path d="M9,44 q25,-16 50,0 q-25,28 -50,0 Z" fill="#FFFFFF"/>
+      <ellipse cx="86" cy="45" rx="25" ry="29" fill="#FFFFFF"/>
+      <circle cx="38" cy="48" r="8" fill="#2A2320"/>
+      <circle cx="82" cy="50" r="10" fill="#2A2320"/>
+      <path d="M8,22 L56,34 L56,46 L8,34 Z" fill="#3A2A22"/>
+      <path d="M112,34 L64,16 L64,28 L112,46 Z" fill="#3A2A22"/>
+    </symbol>
+
+    <!-- ===== MẮT MẶT NẠ KIM LOẠI: khe mắt + lông mày thép ===== -->
+    <symbol id="mask_calm" viewBox="0 0 120 90">
+      <rect x="12" y="36" width="40" height="18" rx="9" fill="#262C33"/>
+      <rect x="68" y="36" width="40" height="18" rx="9" fill="#262C33"/>
+      <rect x="22" y="41" width="18" height="9" rx="4" fill="#E8EEF2"/>
+      <rect x="80" y="41" width="18" height="9" rx="4" fill="#E8EEF2"/>
+      <path d="M10,24 L54,16 L54,30 L10,38 Z" fill="#5E6672"/>
+      <path d="M110,24 L66,16 L66,30 L110,38 Z" fill="#5E6672"/>
+    </symbol>
+    <symbol id="mask_rage" viewBox="0 0 120 90">
+      <rect x="12" y="38" width="40" height="14" rx="7" fill="#262C33"/>
+      <rect x="68" y="38" width="40" height="14" rx="7" fill="#262C33"/>
+      <rect x="24" y="41" width="16" height="8" rx="4" fill="#FFD05A"/>
+      <rect x="80" y="41" width="16" height="8" rx="4" fill="#FFD05A"/>
+      <path d="M8,18 L56,34 L56,18 Z" fill="#5E6672"/>
+      <path d="M112,18 L64,34 L64,18 Z" fill="#5E6672"/>
+    </symbol>
+    <symbol id="mask_doubt" viewBox="0 0 120 90">
+      <rect x="12" y="36" width="40" height="18" rx="9" fill="#262C33"/>
+      <rect x="68" y="36" width="40" height="18" rx="9" fill="#262C33"/>
+      <rect x="22" y="41" width="18" height="9" rx="4" fill="#E8EEF2"/>
+      <rect x="80" y="41" width="18" height="9" rx="4" fill="#E8EEF2"/>
+      <path d="M10,26 L54,18 L54,32 L10,40 Z" fill="#5E6672"/>
+      <path d="M110,10 L66,22 L66,34 L110,24 Z" fill="#5E6672"/>
+    </symbol>
+    <symbol id="mask_shock" viewBox="0 0 120 90">
+      <rect x="10" y="30" width="44" height="26" rx="12" fill="#262C33"/>
+      <rect x="66" y="30" width="44" height="26" rx="12" fill="#262C33"/>
+      <circle cx="32" cy="43" r="7" fill="#E8EEF2"/>
+      <circle cx="88" cy="43" r="7" fill="#E8EEF2"/>
+      <path d="M10,18 L54,14 L54,24 L10,26 Z" fill="#5E6672"/>
+      <path d="M110,18 L66,14 L66,24 L110,26 Z" fill="#5E6672"/>
+    </symbol>
+
+    <!-- ===== MIỆNG ===== -->
+    <symbol id="m_rest" viewBox="0 0 80 50">
+      <path d="M26,25 q14,10 28,0" stroke="#B2705A" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="m_smile" viewBox="0 0 80 50">
+      <path d="M20,20 q20,22 40,0 Z" fill="#8E3A3A"/>
+      <path d="M24,22 q16,8 32,0" fill="#E8907A"/>
+    </symbol>
+    <symbol id="m_a" viewBox="0 0 80 50">
+      <ellipse cx="40" cy="26" rx="15" ry="14" fill="#8E3A3A"/>
+      <ellipse cx="40" cy="34" rx="9" ry="6" fill="#D4635F"/>
+    </symbol>
+    <symbol id="m_o" viewBox="0 0 80 50">
+      <ellipse cx="40" cy="26" rx="10" ry="12" fill="#8E3A3A"/>
+    </symbol>
+    <symbol id="m_e" viewBox="0 0 80 50">
+      <path d="M20,20 h40 a6,6 0 0 1 0,12 h-40 a6,6 0 0 1 0,-12 Z" fill="#8E3A3A"/>
+      <rect x="22" y="20" width="36" height="4" rx="2" fill="#F3EAD2"/>
+    </symbol>
+    <symbol id="m_m" viewBox="0 0 80 50">
+      <rect x="22" y="23" width="36" height="6" rx="3" fill="#B2705A"/>
+    </symbol>
+    <symbol id="m_frown" viewBox="0 0 80 50">
+      <path d="M24,32 q16,-14 32,0" stroke="#B2705A" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="m_grit" viewBox="0 0 80 50">
+      <path d="M20,18 h40 v14 h-40 Z" fill="#8E3A3A"/>
+      <rect x="20" y="22" width="40" height="6" fill="#F3EAD2"/>
+      <g fill="#8E3A3A"><rect x="28" y="22" width="2" height="6"/><rect x="38" y="22" width="2" height="6"/><rect x="48" y="22" width="2" height="6"/></g>
+    </symbol>
+
+    <!-- ===== LƯỚI MIỆNG MẶT NẠ ===== -->
+    <symbol id="g_closed" viewBox="0 0 80 50">
+      <rect x="18" y="18" width="44" height="16" rx="5" fill="#39404A"/>
+      <g fill="#AAB2BD"><rect x="23" y="21" width="4" height="10" rx="2"/><rect x="32" y="21" width="4" height="10" rx="2"/><rect x="41" y="21" width="4" height="10" rx="2"/><rect x="50" y="21" width="4" height="10" rx="2"/></g>
+    </symbol>
+    <symbol id="g_open" viewBox="0 0 80 50">
+      <rect x="18" y="14" width="44" height="24" rx="6" fill="#1A1F25"/>
+      <g fill="#AAB2BD"><rect x="23" y="17" width="4" height="7" rx="2"/><rect x="32" y="17" width="4" height="7" rx="2"/><rect x="41" y="17" width="4" height="7" rx="2"/><rect x="50" y="17" width="4" height="7" rx="2"/></g>
+    </symbol>
+  </defs>
+
+  <rect width="1240" height="820" fill="#0E1413"/>
+
+  <text class="hdr" x="40" y="46">MẮT NGƯỜI — 8 TRẠNG THÁI</text>
+  <g id="hang_mat_nguoi">
+    <g transform="translate(40,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_base" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">thường</text></g>
+    <g transform="translate(190,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_angry" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">giận</text></g>
+    <g transform="translate(340,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_worry" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">lo lắng</text></g>
+    <g transform="translate(490,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_wide" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">trợn</text></g>
+    <g transform="translate(640,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_squint" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">nheo</text></g>
+    <g transform="translate(790,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_closed" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">nhắm</text></g>
+    <g transform="translate(940,66)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_side" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">liếc</text></g>
+    <g transform="translate(1090,66)"><rect class="cell" width="110" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#eye_smug" x="-5" y="10" width="120" height="90"/><text class="lbl" x="55" y="128" text-anchor="middle">khinh</text></g>
+  </g>
+
+  <text class="hdr" x="40" y="262">MẮT MẶT NẠ KIM LOẠI — 4 TRẠNG THÁI</text>
+  <g id="hang_mat_na">
+    <g transform="translate(40,282)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#mask_calm" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">bình thản</text></g>
+    <g transform="translate(190,282)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#mask_rage" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">thịnh nộ</text></g>
+    <g transform="translate(340,282)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#mask_doubt" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">nghi ngờ</text></g>
+    <g transform="translate(490,282)"><rect class="cell" width="140" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#mask_shock" x="10" y="10" width="120" height="90"/><text class="lbl" x="70" y="128" text-anchor="middle">sững sờ</text></g>
+    <g transform="translate(680,282)"><rect class="cell" width="200" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#g_closed" x="60" y="25" width="80" height="50"/><text class="lbl" x="100" y="128" text-anchor="middle">lưới miệng — đóng</text></g>
+    <g transform="translate(890,282)"><rect class="cell" width="200" height="110" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#g_open" x="60" y="25" width="80" height="50"/><text class="lbl" x="100" y="128" text-anchor="middle">lưới miệng — mở</text></g>
+  </g>
+
+  <text class="hdr" x="40" y="478">MIỆNG — 8 KHẨU HÌNH (đủ cho lip-sync theo nhịp thoại)</text>
+  <g id="hang_mieng">
+    <g transform="translate(40,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_rest" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">nghỉ</text></g>
+    <g transform="translate(190,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_smile" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">cười</text></g>
+    <g transform="translate(340,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_a" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">A / Ă</text></g>
+    <g transform="translate(490,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_o" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">O / U</text></g>
+    <g transform="translate(640,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_e" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">E / I</text></g>
+    <g transform="translate(790,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_m" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">M / B / P</text></g>
+    <g transform="translate(940,498)"><rect class="cell" width="140" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_frown" x="30" y="25" width="80" height="50"/><text class="lbl" x="70" y="118" text-anchor="middle">mếu</text></g>
+    <g transform="translate(1090,498)"><rect class="cell" width="110" height="100" fill="#16211E" stroke="#2A3A33" rx="6"/><use href="#m_grit" x="15" y="25" width="80" height="50"/><text class="lbl" x="55" y="118" text-anchor="middle">nghiến</text></g>
+  </g>
+
+  <text class="hdr" x="40" y="676">CÁCH DÙNG</text>
+  <text class="lbl" x="40" y="704">Mỗi ô là một &lt;symbol&gt; có id riêng. Trong After Effects: import file này ở chế độ Composition – Retain Layer Sizes,</text>
+  <text class="lbl" x="40" y="726">mỗi trạng thái thành một layer; gắn tất cả vào một comp &quot;MAT&quot; rồi dùng Time Remap hoặc Joysticks &apos;n Sliders để đổi.</text>
+  <text class="lbl" x="40" y="748">Biểu cảm nằm ở MÍ và LÔNG MÀY, không ở con ngươi — đổi 2 thứ đó là đổi được cảm xúc mà không vẽ lại mặt.</text>
+  <text class="lbl" x="40" y="770">Mặt nạ kim loại dùng đúng cơ chế: khe mắt giữ nguyên, chỉ lông mày thép trượt — nên vẫn &quot;diễn&quot; được dù không có cơ mặt.</text>
+</svg>

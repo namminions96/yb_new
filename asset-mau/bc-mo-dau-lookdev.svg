@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <title>Bối cảnh 2 — Khung look-dev cho đoạn mở đầu dựng bằng Blender</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101436"/>
+      <stop offset=".38" stop-color="#2E2A55"/>
+      <stop offset=".66" stop-color="#8B4A52"/>
+      <stop offset=".86" stop-color="#E08A47"/>
+      <stop offset="1" stop-color="#F6C878"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE9B5" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#FFC06A" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FF8A3C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD9A0" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0B27A" stop-opacity="0"/>
+      <stop offset="1" stop-color="#D98B5A" stop-opacity=".55"/>
+    </linearGradient>
+    <radialGradient id="vig2" cx=".5" cy=".46" r=".74">
+      <stop offset=".42" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".62"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L0 : bầu trời -->
+  <g id="L0_troi">
+    <rect width="1280" height="720" fill="url(#sky)"/>
+    <g id="L0_sao" fill="#FFF3DA">
+      <circle cx="148" cy="62" r="2.2" opacity=".85"/>
+      <circle cx="306" cy="34" r="1.6" opacity=".6"/>
+      <circle cx="452" cy="96" r="2.0" opacity=".7"/>
+      <circle cx="640" cy="48" r="1.5" opacity=".55"/>
+      <circle cx="812" cy="88" r="2.1" opacity=".7"/>
+      <circle cx="980" cy="40" r="1.6" opacity=".6"/>
+      <circle cx="1128" cy="104" r="2.3" opacity=".8"/>
+      <circle cx="1210" cy="56" r="1.5" opacity=".5"/>
+    </g>
+  </g>
+
+  <!-- L1 : mặt trời + tia god-ray (nguồn sáng chính) -->
+  <g id="L1_mat_troi">
+    <circle cx="690" cy="470" r="360" fill="url(#sunGlow)"/>
+    <circle cx="690" cy="470" r="66" fill="#FFE9B5"/>
+    <g id="L1_tia" fill="url(#ray)">
+      <path d="M690,470 L430,-60 L560,-60 Z"/>
+      <path d="M690,470 L600,-60 L690,-60 Z"/>
+      <path d="M690,470 L760,-60 L880,-60 Z"/>
+      <path d="M690,470 L950,-60 L1070,-60 Z"/>
+      <path d="M690,470 L160,120 L120,220 Z"/>
+      <path d="M690,470 L1240,150 L1270,250 Z"/>
+    </g>
+  </g>
+
+  <!-- L2 : dãy núi xa (low-poly, mờ nhất) -->
+  <g id="L2_nui_xa">
+    <path d="M-20,470 L120,352 L236,418 L352,316 L470,430 L592,348 L720,440 L852,338 L978,428 L1096,360 L1300,470 Z" fill="#6A5A84" opacity=".75"/>
+    <g fill="#7E6D96" opacity=".55">
+      <path d="M120,352 L236,418 L170,418 Z"/>
+      <path d="M352,316 L470,430 L402,430 Z"/>
+      <path d="M852,338 L978,428 L906,428 Z"/>
+    </g>
+    <rect x="0" y="392" width="1280" height="80" fill="url(#fog)" opacity=".7"/>
+  </g>
+
+  <!-- L3 : dãy núi giữa -->
+  <g id="L3_nui_giua">
+    <path d="M-20,520 L96,398 L212,478 L336,372 L452,486 L560,424 L700,500 L824,386 L950,484 L1080,402 L1300,520 Z" fill="#4A3F63"/>
+    <g fill="#5C5078">
+      <path d="M96,398 L212,478 L150,478 Z"/>
+      <path d="M336,372 L452,486 L386,486 Z"/>
+      <path d="M824,386 L950,484 L882,484 Z"/>
+      <path d="M1080,402 L1180,470 L1118,470 Z"/>
+    </g>
+    <g fill="#38304C">
+      <path d="M96,398 L150,478 L30,478 Z"/>
+      <path d="M336,372 L386,486 L248,486 Z"/>
+      <path d="M824,386 L882,484 L742,484 Z"/>
+    </g>
+    <rect x="0" y="452" width="1280" height="76" fill="url(#fog)" opacity=".55"/>
+  </g>
+
+  <!-- L4 : mỏm đá trung tâm + lâu đài (chủ thể) -->
+  <g id="L4_lau_dai">
+    <path d="M430,720 L470,560 L556,470 L640,430 L742,476 L820,566 L862,720 Z" fill="#2B2440"/>
+    <g fill="#372E52">
+      <path d="M556,470 L640,430 L612,560 Z"/>
+      <path d="M742,476 L820,566 L718,580 Z"/>
+    </g>
+    <g fill="#1F1A30">
+      <path d="M470,560 L556,470 L540,720 L430,720 Z"/>
+    </g>
+    <g id="L4_thap" fill="#241E38">
+      <rect x="556" y="286" width="60" height="150"/>
+      <path d="M548,286 h76 l-38,-46 Z"/>
+      <rect x="664" y="256" width="72" height="182"/>
+      <path d="M654,256 h92 l-46,-54 Z"/>
+      <rect x="616" y="330" width="48" height="108"/>
+      <path d="M608,330 h64 l-32,-38 Z"/>
+      <rect x="520" y="360" width="40" height="92"/>
+      <path d="M512,360 h56 l-28,-32 Z"/>
+    </g>
+    <g id="L4_tuong_thanh" fill="#241E38">
+      <path d="M496,400 h300 v46 h-300 Z"/>
+      <g fill="#241E38">
+        <rect x="496" y="384" width="18" height="18"/>
+        <rect x="532" y="384" width="18" height="18"/>
+        <rect x="568" y="384" width="18" height="18"/>
+        <rect x="604" y="384" width="18" height="18"/>
+        <rect x="640" y="384" width="18" height="18"/>
+        <rect x="676" y="384" width="18" height="18"/>
+        <rect x="712" y="384" width="18" height="18"/>
+        <rect x="748" y="384" width="18" height="18"/>
+        <rect x="778" y="384" width="18" height="18"/>
+      </g>
+    </g>
+    <g id="L4_den_cua_so" fill="#FFC963">
+      <rect x="572" y="330" width="10" height="16" rx="2"/>
+      <rect x="592" y="368" width="10" height="16" rx="2"/>
+      <rect x="682" y="300" width="11" height="18" rx="2"/>
+      <rect x="708" y="344" width="11" height="18" rx="2"/>
+      <rect x="628" y="364" width="10" height="16" rx="2"/>
+      <rect x="532" y="396" width="9" height="14" rx="2"/>
+      <rect x="556" y="418" width="9" height="14" rx="2"/>
+      <rect x="640" y="414" width="9" height="14" rx="2"/>
+      <rect x="724" y="412" width="9" height="14" rx="2"/>
+    </g>
+    <g id="L4_co_thap" fill="#2E7A3E">
+      <path d="M700,202 l34,10 -34,10 Z"/>
+      <path d="M586,240 l30,9 -30,9 Z"/>
+    </g>
+  </g>
+
+  <!-- L5 : sương chân núi -->
+  <g id="L5_suong">
+    <ellipse cx="420" cy="586" rx="330" ry="46" fill="#E09A62" opacity=".26"/>
+    <ellipse cx="900" cy="602" rx="300" ry="42" fill="#E09A62" opacity=".22"/>
+  </g>
+
+  <!-- L6 : vách đá tiền cảnh (đóng khung, parallax nhanh nhất) -->
+  <g id="L6_tien_canh">
+    <path d="M-20,720 L-20,470 L70,520 L150,478 L210,560 L268,620 L300,720 Z" fill="#120F1E"/>
+    <path d="M1300,720 L1300,440 L1210,500 L1140,462 L1072,548 L1010,626 L980,720 Z" fill="#120F1E"/>
+    <g fill="#1B1730">
+      <path d="M70,520 L150,478 L210,560 L120,586 Z"/>
+      <path d="M1210,500 L1140,462 L1072,548 L1176,572 Z"/>
+    </g>
+    <g id="L6_cay" fill="#0C0A16">
+      <path d="M186,500 l20,-54 20,54 Z"/>
+      <path d="M196,470 l10,-40 10,40 Z"/>
+      <path d="M1096,520 l22,-58 22,58 Z"/>
+      <path d="M1107,488 l11,-42 11,42 Z"/>
+    </g>
+  </g>
+
+  <!-- L7 : chim bay -->
+  <g id="L7_chim" stroke="#241E38" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M300,214 q10,-8 20,0 q10,-8 20,0"/>
+    <path d="M372,254 q8,-6 16,0 q8,-6 16,0"/>
+    <path d="M932,196 q9,-7 18,0 q9,-7 18,0"/>
+  </g>
+
+  <!-- L8 : vignette -->
+  <g id="L8_vignette">
+    <rect width="1280" height="720" fill="url(#vig2)"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+# --- Video nguồn tham chiếu ---------------------------------------------
+# Không đưa lên repo: đây là video của người khác, và riêng một file đã 185 MB
+# trong khi GitHub chặn cứng ở 100 MB mỗi file.
+*.mp4
+*.mov
+*.mkv
+
+# --- Frame trích từ video tham chiếu -------------------------------------
+# Ảnh tĩnh cắt ra từ video của người khác -> không phát hành lại công khai.
+phan-tich-frames/
+
+# --- Kết quả render (sinh lại được bằng script) ---------------------------
+render/
+*.blend
+*.blend1
+
+# --- Rác hệ thống ---------------------------------------------------------
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store

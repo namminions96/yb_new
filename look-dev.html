@@ -1,0 +1,337 @@
+<title>Bảng Look-dev DOM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Oswald:wght@400;500;600&display=swap">
+
+<style>
+/* Bảng duyệt art một cột: mỗi shot là một khung 16:9 full-bleed, chú thích nằm dưới.
+   Chủ đích một tông tối — đây là bảng look-dev, xem trên máy chiếu phòng duyệt. */
+:root{
+  --ink:#0E1413; --panel:#16211E; --panel2:#1D2B26; --line:#2A3A33;
+  --fg:#E8EFEA; --muted:#8FA69C; --gold:#F7BC40; --green:#378F4D; --metal:#8B919D;
+  --d:'Oswald',system-ui,sans-serif; --b:'Be Vietnam Pro',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--ink);color:var(--fg);font-family:var(--b);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 72px}
+
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.1;text-transform:uppercase}
+h2{font-size:clamp(20px,3.2vw,28px);text-transform:uppercase}
+h3{font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+p{margin:0}
+.eyebrow{font-family:var(--d);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+header{display:flex;flex-direction:column;gap:14px;padding-block:44px 34px;border-bottom:1px solid var(--line)}
+header p.lede{color:var(--muted);max-width:62ch}
+
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+button{font-family:var(--d);font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:999px;
+  padding:9px 18px;cursor:pointer;transition:background .18s,border-color .18s}
+button:hover{background:#26382f;border-color:var(--green)}
+button[aria-pressed="true"]{background:var(--gold);color:#17120A;border-color:var(--gold)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+section{padding-block:52px;border-bottom:1px solid var(--line)}
+.shead{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;margin-bottom:8px}
+.tag{font-family:var(--d);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tag.claude{color:#7FD79A;border-color:#2E6B41}
+.tag.blender{color:#FFAE6B;border-color:#7A4A22}
+.note{color:var(--muted);max-width:68ch;margin-top:10px}
+
+/* ---- khung shot ---- */
+.frame{position:relative;aspect-ratio:16/9;max-width:100%;margin-top:22px;overflow:hidden;
+  border:1px solid var(--line);border-radius:4px;background:#0A0F0E}
+.frame img{position:absolute;display:block}
+.frame .bg{inset:0;width:100%;height:100%;object-fit:cover;transform-origin:52% 62%}
+.frame .ch{bottom:19%;transform-origin:50% 100%}
+.frame .ch.lead{left:50%;height:46%;translate:-50% 0;z-index:2}
+.frame .ch.kid{left:31%;height:31%;translate:-50% 0;z-index:1}
+.frame.solo .bg{object-fit:contain;background:#0A0F0E}
+
+.playing .bg{animation:push 7s ease-in-out infinite alternate}
+.playing .ch.lead{animation:leadmove 7s ease-in-out infinite alternate, bob 2.6s ease-in-out infinite}
+.playing .ch.kid{animation:kidmove 7s ease-in-out infinite alternate, bob 3.1s ease-in-out infinite .4s}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes leadmove{from{scale:1;translate:-50% 0}to{scale:1.16;translate:-50% 1%}}
+@keyframes kidmove{from{scale:1;translate:-50% 0}to{scale:1.21;translate:-54% 1.4%}}
+@keyframes bob{0%,100%{margin-bottom:0}50%{margin-bottom:.7%}}
+
+.cap{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:13px;color:var(--muted)}
+.cap b{color:var(--fg);font-weight:500}
+
+/* ---- bảng tra cứu khổ rộng ---- */
+.plate{margin-top:22px;border:1px solid var(--line);border-radius:4px;background:#0A0F0E;padding:10px}
+.plate img{display:block;width:100%;height:auto;max-width:100%}
+
+/* ---- bảng nhân vật ---- */
+.sheet{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;min-width:0}
+.card .stage{display:flex;align-items:flex-end;justify-content:center;gap:18px;
+  background:linear-gradient(180deg,#1F2E28,#131C19);border-radius:4px;padding:18px 14px 0;min-height:230px}
+.card .stage img{display:block;max-width:100%}
+.card h3{margin-bottom:10px}
+.layers{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.layers li{font-family:var(--d);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:3px 8px}
+
+/* ---- palette ---- */
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:22px}
+.sw{border:1px solid var(--line);border-radius:5px;overflow:hidden;min-width:0}
+.sw .chip{height:62px}
+.sw .meta{padding:9px 11px;background:var(--panel);font-size:11.5px;line-height:1.45}
+.sw .meta code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--gold);font-size:11px}
+.sw .meta span{display:block;color:var(--muted)}
+
+/* ---- bảng chia việc ---- */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:24px}
+.split .card ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.split .card li{margin-bottom:7px}
+.split .card li b{color:var(--fg);font-weight:500}
+.path{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--gold);
+  background:#101917;border:1px solid var(--line);border-radius:4px;padding:7px 10px;
+  margin-top:14px;overflow-x:auto;white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){
+  .playing .bg,.playing .ch.lead,.playing .ch.kid{animation:none}
+}
+</style>
+
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Dự án DOM · Bảng duyệt art · v1</p>
+    <h1>Ngoại hình nhân vật &amp; bối cảnh<br>cho hai đoạn đầu</h1>
+    <p class="lede">Hai đoạn được dựng theo đúng hệ màu và ngôn ngữ hình ảnh rút ra từ bản phân tích:
+      flat vector không viền, shading gradient nhẹ, vignette 25%, bụi lơ lửng. Đoạn 1 sinh hoàn toàn
+      bằng SVG nên sửa được tới từng mảng màu; đoạn 2 phải qua Blender vì camera bay xuyên các lớp.</p>
+    <div class="bar">
+      <button id="play" aria-pressed="false">Phát thử chuyển động</button>
+      <button id="solo" aria-pressed="false">Ẩn nhân vật</button>
+    </div>
+  </header>
+
+  <!-- ================= ĐOẠN 1 ================= -->
+  <section>
+    <div class="shead">
+      <span class="eyebrow">Đoạn 1</span>
+      <h2>Phòng ngai vàng</h2>
+      <span class="tag claude">SVG sinh trên Claude → rig AE</span>
+    </div>
+    <p class="note">Shot hội thoại, chuyển động thấp: camera chỉ push-in chậm 9% và nhân vật diễn bằng
+      mắt với mí. Toàn bộ khung này là một file SVG 10 lớp đã đặt tên sẵn theo thứ tự parallax,
+      import thẳng vào After Effects là có ngay 10 layer tách rời.</p>
+
+    <div class="frame" id="f1">
+      <img class="bg" src="asset-mau/bc-ngai-vang.svg" alt="Phòng ngai vàng: cửa sổ kính màu, cột đá, ngai vàng và thảm xanh">
+      <img class="ch kid" src="asset-mau/nv-cau-be.svg" alt="Nhân vật cậu bé">
+      <img class="ch lead" src="asset-mau/nv-lanh-chua.svg" alt="Nhân vật Lãnh Chúa">
+    </div>
+    <div class="cap">
+      <span><b>10 lớp</b> parallax 0→100%</span>
+      <span><b>Camera</b> push-in 9%, 7 giây</span>
+      <span><b>Nhân vật</b> cao 46% khung — chuẩn đọc trên điện thoại</span>
+      <span><b>Nguồn sáng</b> cửa sổ + 2 đuốc + 6 nến</span>
+    </div>
+
+    <div class="sheet">
+      <div class="card">
+        <h3>Lãnh Chúa</h3>
+        <div class="stage"><img src="asset-mau/nv-lanh-chua.svg" alt="Nhân vật Lãnh Chúa, toàn thân" style="height:200px"></div>
+        <p class="note" style="margin-top:14px;font-size:14px">Nhận diện chỉ bằng silhouette + 3 màu:
+          mũ trùm xanh, mặt nạ xám, khoá vàng. Biểu cảm nằm ở hai thanh lông mày kim loại và khe mắt —
+          đủ diễn giận, nghi ngờ, khinh thường mà không cần vẽ lại mặt.</p>
+        <ul class="layers">
+          <li>L0 bóng</li><li>L1 choàng sau</li><li>L2 chân</li><li>L3 thân</li>
+          <li>L4 choàng trước</li><li>L5 tay</li><li>L6 khoá cổ</li><li>L7 đầu</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Cậu bé</h3>
+        <div class="stage"><img src="asset-mau/nv-cau-be.svg" alt="Nhân vật cậu bé, toàn thân" style="height:200px"></div>
+        <p class="note" style="margin-top:14px;font-size:14px">Dùng lại nguyên bộ khung của Lãnh Chúa,
+          chỉ đổi màu, tóc và tỉ lệ đầu/thân. Đây là cách duy nhất để ra hàng chục nhân vật phụ mà
+          không phát sinh thêm chi phí rig.</p>
+        <ul class="layers">
+          <li>L0 bóng</li><li>L2 chân</li><li>L3 thân</li><li>L5 tay</li><li>L7 đầu</li><li>L7 tóc</li><li>L7 mắt</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ĐOẠN 2 ================= -->
+  <section>
+    <div class="shead">
+      <span class="eyebrow">Đoạn 2</span>
+      <h2>Mở đầu — bay qua thung lũng</h2>
+      <span class="tag blender">Blender</span>
+    </div>
+    <p class="note">Khung dưới đây là look-dev target: camera xuất phát thấp bên trái, bay tới và
+      ngẩng lên lâu đài trong 6 giây, tiêu cự đẩy từ 38mm lên 52mm. Bốn lớp núi phải trượt qua nhau
+      với tốc độ thật và tia nắng phải xuyên qua khe núi — AE giả được chuyển động, nhưng không giả
+      được god-ray thể tích khi camera đổi góc. Vì vậy đoạn này dựng trong Blender.</p>
+
+    <div class="frame solo" id="f2">
+      <img class="bg" src="asset-mau/bc-mo-dau-lookdev.svg" alt="Thung lũng hoàng hôn với lâu đài trên mỏm đá, tia nắng xuyên qua núi">
+    </div>
+    <div class="cap">
+      <span><b>6 giây</b> · 144 frame @ 24fps</span>
+      <span><b>4 lớp núi</b> + 2 vách đá tiền cảnh</span>
+      <span><b>Volume scatter</b> density 0.012 → god-ray</span>
+      <span><b>Hậu kỳ</b> Fog Glow + vignette 25%</span>
+    </div>
+
+    <div class="split">
+      <div class="card">
+        <h3>Vì sao phải là Blender</h3>
+        <ul>
+          <li><b>Parallax thật:</b> 4 lớp núi ở độ sâu Y 78→220, camera đi 56 đơn vị — tỉ lệ trượt giữa các lớp đổi liên tục, không phải một hằng số như trong AE.</li>
+          <li><b>God-ray thể tích:</b> tia nắng phải bám theo khe núi khi góc camera đổi; làm bằng mask trong AE sẽ lộ ngay.</li>
+          <li><b>Depth of field:</b> vách đá tiền cảnh mờ dần khi camera lướt qua.</li>
+          <li><b>Ngẩng camera:</b> target trôi từ z=14 lên z=24 — phối cảnh lâu đài phải đổi theo.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Script dựng sẵn</h3>
+        <ul>
+          <li>Dựng toàn bộ scene, vật liệu, ánh sáng, camera, compositor <b>từ một file .py</b> — không phải model tay.</li>
+          <li>Núi vẫn là <b>tấm phẳng</b> đặt ở các độ sâu khác nhau, nên giữ nguyên chất 2.5D của đoạn 1.</li>
+          <li>Bảng màu <b>lấy thẳng</b> từ hệ màu dưới đây, không lệch tông giữa hai đoạn.</li>
+          <li>Render PNG sequence ra <code>//render/</code> rồi ghép trong AE cùng các shot SVG.</li>
+        </ul>
+        <div class="path">asset-mau/blender_doan2_mo_dau.py</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THƯ VIỆN ================= -->
+  <section>
+    <div class="shead">
+      <span class="eyebrow">Sản xuất hàng loạt</span>
+      <h2>Thư viện asset</h2>
+      <span class="tag claude">Sinh bằng script, sửa được</span>
+    </div>
+    <p class="note">Ba bộ dưới đây mới là thứ quyết định một video 20 phút có làm nổi hay không.
+      Không bộ nào vẽ tay từng cái: tất cả sinh ra từ script, thêm một mục vào bảng dữ liệu rồi
+      chạy lại là có thêm asset.</p>
+
+    <div class="plate"><img src="asset-mau/nv-bien-the-bang.svg" alt="Năm biến thể màu của cùng một nhân vật: gốc, tím, đỏ, lam, vàng"></div>
+    <div class="cap">
+      <span><b>1 rig → 5 nhân vật</b> chỉ đổi 6 mã màu</span>
+      <span><b>Tên lớp giữ nguyên</b> nên rig AE dùng lại nguyên vẹn</span>
+      <span><b>Kim loại và vàng kim</b> cố định để các phe vẫn cùng một thế giới</span>
+    </div>
+
+    <div class="plate"><img src="asset-mau/kit-bieu-cam.svg" alt="Kit biểu cảm: 8 trạng thái mắt người, 4 trạng thái mắt mặt nạ, 8 khẩu hình miệng"></div>
+    <div class="cap">
+      <span><b>8 mắt người</b> + 4 mắt mặt nạ kim loại</span>
+      <span><b>8 khẩu hình</b> đủ cho lip-sync theo nhịp thoại</span>
+      <span><b>Cảm xúc nằm ở mí và lông mày</b>, không ở con ngươi</span>
+    </div>
+
+    <div class="plate"><img src="asset-mau/thu-vien-boi-canh.svg" alt="Thư viện 24 module bối cảnh và props: cột đá, cửa sổ, đuốc, cây, rương, màn hình điều khiển"></div>
+    <div class="cap">
+      <span><b>24 module</b> kiến trúc · nội thất · thiên nhiên · props</span>
+      <span><b>Khung chuẩn</b> 100×120, ghép bằng thẻ <code style="color:var(--gold)">&lt;use&gt;</code></span>
+      <span><b>Mục tiêu</b> 60–80 bối cảnh mà không vẽ mới cái nào</span>
+    </div>
+
+    <div class="split">
+      <div class="card">
+        <h3>Tự động hoá camera trong AE</h3>
+        <ul>
+          <li>Chọn nhiều comp ở panel Project rồi chạy script — mỗi comp nhận một chuyển động riêng.</li>
+          <li><b>Chế độ phẳng:</b> một adjustment layer có effect Transform cho cả shot.</li>
+          <li><b>Chế độ parallax:</b> animate từng lớp với hệ số độ sâu lấy từ thứ tự lớp — lớp dưới cùng chạy 35%, lớp trên cùng chạy 125%.</li>
+          <li>Biên độ khoá theo số đo video gốc: zoom 3–9%, pan 1,5–4%, luôn ease in-out.</li>
+        </ul>
+        <div class="path">asset-mau/ae_camera_auto.jsx</div>
+      </div>
+      <div class="card">
+        <h3>Script sinh asset</h3>
+        <ul>
+          <li><b>tao-thu-vien.py</b> — thêm module vào dict <code style="color:var(--gold)">MODULES</code>, chạy lại, bảng tra cứu tự dựng lại.</li>
+          <li><b>tao-bien-the.py</b> — thêm phe vào dict <code style="color:var(--gold)">VARIANTS</code>, chạy lại, ra file nhân vật mới.</li>
+          <li><b>blender_doan2_mo_dau.py</b> — dựng nguyên scene 3D cho shot chuyển động cao.</li>
+          <li>Cả ba đều là text, nên sửa được bằng tay hoặc nhờ mình sửa tiếp.</li>
+        </ul>
+        <div class="path">asset-mau/*.py</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HỆ MÀU ================= -->
+  <section>
+    <div class="shead">
+      <span class="eyebrow">Dùng chung</span>
+      <h2>Hệ màu</h2>
+    </div>
+    <p class="note">Ba màu thương hiệu bất biến — xanh, vàng kim, xám giáp — giữ nguyên ở mọi bối cảnh,
+      kể cả khi nền đổi sang hoàng hôn tím. Nền thì đổi hẳn theo chương.</p>
+    <div class="pal">
+      <div class="sw"><div class="chip" style="background:#378F4D"></div><div class="meta"><code>#378F4D</code><span>Xanh chủ đạo</span></div></div>
+      <div class="sw"><div class="chip" style="background:#1D542F"></div><div class="meta"><code>#1D542F</code><span>Xanh bóng</span></div></div>
+      <div class="sw"><div class="chip" style="background:#F7BC40"></div><div class="meta"><code>#F7BC40</code><span>Vàng kim</span></div></div>
+      <div class="sw"><div class="chip" style="background:#8B919D"></div><div class="meta"><code>#8B919D</code><span>Xám giáp</span></div></div>
+      <div class="sw"><div class="chip" style="background:#15201E"></div><div class="meta"><code>#15201E</code><span>Tường ngai vàng</span></div></div>
+      <div class="sw"><div class="chip" style="background:#101436"></div><div class="meta"><code>#101436</code><span>Trời đêm</span></div></div>
+      <div class="sw"><div class="chip" style="background:#8B4A52"></div><div class="meta"><code>#8B4A52</code><span>Dải tím hoàng hôn</span></div></div>
+      <div class="sw"><div class="chip" style="background:#F6C878"></div><div class="meta"><code>#F6C878</code><span>Chân trời</span></div></div>
+    </div>
+  </section>
+
+  <section style="border-bottom:none">
+    <div class="shead">
+      <span class="eyebrow">Bước tiếp</span>
+      <h2>Chia việc</h2>
+    </div>
+    <div class="split">
+      <div class="card">
+        <h3 style="color:#7FD79A">Trên Claude</h3>
+        <ul>
+          <li>Thư viện SVG: nhân vật phụ, props, module bối cảnh (cột, cửa sổ, đuốc, bàn, cây).</li>
+          <li>Shot list có timecode, nhịp 25–30 cut/phút.</li>
+          <li>Expression / JSX cho AE để gán camera move hàng loạt.</li>
+          <li>Script ffmpeg ráp và render.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="color:#FFAE6B">Trong Blender</h3>
+        <ul>
+          <li>Chỉ các shot chuyển động cao: mở đầu, cảnh bay, cảnh vũ trụ, cảnh hé lộ quy mô.</li>
+          <li>Ước lượng 6–10 shot trên một video 20 phút — phần còn lại vẫn là SVG.</li>
+          <li>Xuất PNG sequence, ghép chung timeline với các shot vector.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  var frames = [document.getElementById('f1'), document.getElementById('f2')];
+  var play = document.getElementById('play');
+  var solo = document.getElementById('solo');
+
+  play.addEventListener('click', function(){
+    var on = play.getAttribute('aria-pressed') === 'true';
+    play.setAttribute('aria-pressed', String(!on));
+    play.textContent = on ? 'Phát thử chuyển động' : 'Dừng';
+    frames.forEach(function(f){ if(f) f.classList.toggle('playing', !on); });
+  });
+
+  solo.addEventListener('click', function(){
+    var on = solo.getAttribute('aria-pressed') === 'true';
+    solo.setAttribute('aria-pressed', String(!on));
+    solo.textContent = on ? 'Ẩn nhân vật' : 'Hiện nhân vật';
+    var f = frames[0];
+    if(!f) return;
+    f.querySelectorAll('.ch').forEach(function(img){ img.hidden = !on; });
+  });
+})();
+</script>

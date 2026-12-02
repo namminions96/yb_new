@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 640" width="440" height="640">
+  <title>Lãnh Chúa — nhân vật chính (flat vector, tách lớp để rig AE)</title>
+  <defs>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".30"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C5CED3"/>
+      <stop offset=".58" stop-color="#9AA2AE"/>
+      <stop offset="1" stop-color="#737B88"/>
+    </linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD873"/>
+      <stop offset="1" stop-color="#B89436"/>
+    </linearGradient>
+    <radialGradient id="gShadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- L0 : bóng đổ dưới chân -->
+  <g id="L0_bong">
+    <ellipse cx="220" cy="592" rx="126" ry="19" fill="url(#gShadow)"/>
+  </g>
+
+  <!-- L1 : áo choàng sau (2 cánh, chừa chỗ cho chân) -->
+  <g id="L1_aochoang_sau">
+    <path d="M152,250 C126,330 110,424 102,520 C126,534 150,534 172,524 C166,424 160,330 158,250 Z" fill="#3A2A66"/>
+    <path d="M288,250 C314,330 330,424 338,520 C314,534 290,534 268,524 C274,424 280,330 282,250 Z" fill="#3A2A66"/>
+    <path d="M152,250 C126,330 110,424 102,520 C126,534 150,534 172,524 C166,424 160,330 158,250 Z" fill="url(#sh)"/>
+    <path d="M288,250 C314,330 330,424 338,520 C314,534 290,534 268,524 C274,424 280,330 282,250 Z" fill="url(#sh)"/>
+  </g>
+
+  <!-- L2 : chân / giáp ống -->
+  <g id="L2_chan_phai">
+    <path d="M226,404 h34 a9,9 0 0 1 9,9 v128 a9,9 0 0 1 -9,9 h-34 a9,9 0 0 1 -9,-9 v-128 a9,9 0 0 1 9,-9 Z" fill="url(#gMetal)"/>
+    <rect x="219" y="440" width="48" height="11" rx="5" fill="#737B88" opacity=".5"/>
+    <rect x="219" y="486" width="48" height="11" rx="5" fill="#737B88" opacity=".5"/>
+    <path d="M222,542 h44 a14,14 0 0 1 14,14 v12 a12,12 0 0 1 -12,12 h-52 a12,12 0 0 1 -12,-12 v-12 a14,14 0 0 1 14,-14 Z" fill="#8B919D"/>
+    <path d="M222,542 h44 a14,14 0 0 1 14,14 v12 a12,12 0 0 1 -12,12 h-52 a12,12 0 0 1 -12,-12 v-12 a14,14 0 0 1 14,-14 Z" fill="url(#sh)"/>
+  </g>
+  <g id="L2_chan_trai">
+    <path d="M180,404 h34 a9,9 0 0 1 9,9 v128 a9,9 0 0 1 -9,9 h-34 a9,9 0 0 1 -9,-9 v-128 a9,9 0 0 1 9,-9 Z" fill="url(#gMetal)"/>
+    <rect x="173" y="440" width="48" height="11" rx="5" fill="#737B88" opacity=".5"/>
+    <rect x="173" y="486" width="48" height="11" rx="5" fill="#737B88" opacity=".5"/>
+    <path d="M174,542 h44 a14,14 0 0 1 14,14 v12 a12,12 0 0 1 -12,12 h-52 a12,12 0 0 1 -12,-12 v-12 a14,14 0 0 1 14,-14 Z" fill="#9AA2AE"/>
+    <path d="M174,542 h44 a14,14 0 0 1 14,14 v12 a12,12 0 0 1 -12,12 h-52 a12,12 0 0 1 -12,-12 v-12 a14,14 0 0 1 14,-14 Z" fill="url(#sh)"/>
+  </g>
+  <rect id="L2_khe_chan" x="218" y="406" width="8" height="172" rx="4" fill="#5E6672" opacity=".55"/>
+
+  <!-- L3 : thân áo + thắt lưng + vạt răng cưa -->
+  <g id="L3_than">
+    <path d="M158,248 L282,248 C288,292 290,324 289,352 L151,352 C150,324 152,292 158,248 Z" fill="#6A4FB0"/>
+    <path d="M158,248 L282,248 C288,292 290,324 289,352 L151,352 C150,324 152,292 158,248 Z" fill="url(#hl)"/>
+    <g id="L3_hoatiet" fill="#5A4199" opacity=".85">
+      <rect x="172" y="268" width="19" height="19" rx="3"/>
+      <rect x="203" y="268" width="19" height="19" rx="3"/>
+      <rect x="234" y="268" width="19" height="19" rx="3"/>
+      <rect x="172" y="298" width="19" height="19" rx="3"/>
+      <rect x="203" y="298" width="19" height="19" rx="3"/>
+      <rect x="234" y="298" width="19" height="19" rx="3"/>
+    </g>
+    <path d="M148,352 h144 a9,9 0 0 1 9,9 v18 a9,9 0 0 1 -9,9 h-144 a9,9 0 0 1 -9,-9 v-18 a9,9 0 0 1 9,-9 Z" fill="#5E4436"/>
+    <rect x="196" y="355" width="48" height="27" rx="5" fill="url(#gGold)"/>
+    <rect x="207" y="363" width="26" height="10" rx="3" fill="#8A6A1E" opacity=".5"/>
+    <path d="M150,388 H290 V404 l-17.5,18 -17.5,-18 -17.5,18 -17.5,-18 -17.5,18 -17.5,-18 -17.5,18 -17.5,-18 Z" fill="#5A4199"/>
+    <path d="M150,388 H290 V404 l-17.5,18 -17.5,-18 -17.5,18 -17.5,-18 -17.5,18 -17.5,-18 -17.5,18 -17.5,-18 Z" fill="url(#sh)"/>
+  </g>
+
+  <!-- L4 : vạt áo choàng trước (sáng hơn lớp sau để tách khối) -->
+  <g id="L4_aochoang_truoc">
+    <path d="M156,250 C146,336 142,440 138,528 L176,532 C178,440 174,336 176,250 Z" fill="#523A8C"/>
+    <path d="M284,250 C294,336 298,440 302,528 L264,532 C262,440 266,336 264,250 Z" fill="#523A8C"/>
+    <path d="M156,250 C146,336 142,440 138,528 L176,532 C178,440 174,336 176,250 Z" fill="url(#sh)"/>
+    <path d="M284,250 C294,336 298,440 302,528 L264,532 C262,440 266,336 264,250 Z" fill="url(#sh)"/>
+  </g>
+
+  <!-- L5 : tay -->
+  <g id="L5_tay_trai">
+    <path d="M126,272 h34 a15,15 0 0 1 15,15 v62 a15,15 0 0 1 -15,15 h-34 a15,15 0 0 1 -15,-15 v-62 a15,15 0 0 1 15,-15 Z" fill="url(#gMetal)"/>
+    <path d="M120,356 h32 a13,13 0 0 1 13,13 v50 a13,13 0 0 1 -13,13 h-32 a13,13 0 0 1 -13,-13 v-50 a13,13 0 0 1 13,-13 Z" fill="#9AA2AE"/>
+    <rect x="108" y="372" width="56" height="10" rx="5" fill="#737B88" opacity=".55"/>
+    <ellipse cx="136" cy="448" rx="22" ry="25" fill="#C5CED3"/>
+    <ellipse cx="136" cy="448" rx="22" ry="25" fill="url(#sh)"/>
+    <circle cx="146" cy="262" r="28" fill="url(#gMetal)"/>
+    <circle cx="146" cy="262" r="14" fill="#737B88" opacity=".4"/>
+  </g>
+  <g id="L5_tay_phai">
+    <path d="M280,272 h34 a15,15 0 0 1 15,15 v62 a15,15 0 0 1 -15,15 h-34 a15,15 0 0 1 -15,-15 v-62 a15,15 0 0 1 15,-15 Z" fill="url(#gMetal)"/>
+    <path d="M288,356 h32 a13,13 0 0 1 13,13 v50 a13,13 0 0 1 -13,13 h-32 a13,13 0 0 1 -13,-13 v-50 a13,13 0 0 1 13,-13 Z" fill="#9AA2AE"/>
+    <rect x="276" y="372" width="56" height="10" rx="5" fill="#737B88" opacity=".55"/>
+    <ellipse cx="304" cy="448" rx="22" ry="25" fill="#C5CED3"/>
+    <ellipse cx="304" cy="448" rx="22" ry="25" fill="url(#sh)"/>
+    <circle cx="294" cy="262" r="28" fill="url(#gMetal)"/>
+    <circle cx="294" cy="262" r="14" fill="#737B88" opacity=".4"/>
+  </g>
+
+  <!-- L6 : khoá vàng + dây cổ áo -->
+  <g id="L6_khoa_co">
+    <path d="M182,252 Q220,272 258,252" stroke="url(#gGold)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle cx="178" cy="250" r="15" fill="url(#gGold)"/>
+    <circle cx="262" cy="250" r="15" fill="url(#gGold)"/>
+    <circle cx="178" cy="250" r="6" fill="#8A6A1E" opacity=".5"/>
+    <circle cx="262" cy="250" r="6" fill="#8A6A1E" opacity=".5"/>
+  </g>
+
+  <!-- L7 : đầu — mũ trùm, mặt nạ, mắt, miệng -->
+  <g id="L7_dau">
+    <path d="M220,60 C292,60 336,112 336,178 C336,212 328,232 318,252 L122,252 C112,232 104,212 104,178 C104,112 148,60 220,60 Z" fill="#6A4FB0"/>
+    <path d="M220,60 C292,60 336,112 336,178 C336,212 328,232 318,252 L122,252 C112,232 104,212 104,178 C104,112 148,60 220,60 Z" fill="url(#hl)"/>
+    <path d="M220,76 C274,76 308,118 308,172 C308,212 284,248 220,248 C156,248 132,212 132,172 C132,118 166,76 220,76 Z" fill="#1E1538"/>
+    <g id="L7_matna">
+      <path d="M220,102 C254,102 276,126 276,164 C276,208 254,240 220,240 C186,240 164,208 164,164 C164,126 186,102 220,102 Z" fill="url(#gMetal)"/>
+      <path d="M220,102 C254,102 276,126 276,164 C276,208 254,240 220,240 C186,240 164,208 164,164 C164,126 186,102 220,102 Z" fill="url(#sh)"/>
+      <path d="M176,136 L212,130 L212,142 L176,148 Z" fill="#5E6672"/>
+      <path d="M264,136 L228,130 L228,142 L264,148 Z" fill="#5E6672"/>
+      <g id="L7_mat">
+        <rect x="178" y="150" width="32" height="15" rx="7" fill="#262C33"/>
+        <rect x="230" y="150" width="32" height="15" rx="7" fill="#262C33"/>
+        <rect x="186" y="154" width="14" height="8" rx="4" fill="#E8EEF2"/>
+        <rect x="238" y="154" width="14" height="8" rx="4" fill="#E8EEF2"/>
+      </g>
+      <path d="M216,170 h8 l4,26 h-16 Z" fill="#737B88" opacity=".45"/>
+      <g id="L7_mieng">
+        <rect x="192" y="200" width="56" height="22" rx="6" fill="#39404A"/>
+        <g fill="#AAB2BD">
+          <rect x="198" y="204" width="5" height="14" rx="2"/>
+          <rect x="209" y="204" width="5" height="14" rx="2"/>
+          <rect x="220" y="204" width="5" height="14" rx="2"/>
+          <rect x="231" y="204" width="5" height="14" rx="2"/>
+          <rect x="242" y="204" width="5" height="14" rx="2"/>
+        </g>
+      </g>
+    </g>
+    <path d="M220,60 C292,60 336,112 336,178 C336,212 328,232 318,252 L122,252 C112,232 104,212 104,178 C104,112 148,60 220,60 Z" fill="url(#sh)" opacity=".65"/>
+  </g>
+</svg>

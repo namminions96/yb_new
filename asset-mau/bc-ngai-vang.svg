@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <title>Bối cảnh 1 — Phòng ngai vàng (tách lớp cho parallax AE)</title>
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15201E"/>
+      <stop offset=".55" stop-color="#1E2C28"/>
+      <stop offset="1" stop-color="#121B19"/>
+    </linearGradient>
+    <linearGradient id="glassA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD873"/>
+      <stop offset="1" stop-color="#E0A52F"/>
+    </linearGradient>
+    <linearGradient id="glassB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FE08B"/>
+      <stop offset="1" stop-color="#3E9A4E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD873"/>
+      <stop offset="1" stop-color="#B08324"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7E9088"/>
+      <stop offset="1" stop-color="#4C5C55"/>
+    </linearGradient>
+    <linearGradient id="carpet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E7A3E"/>
+      <stop offset="1" stop-color="#1B4A26"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B4A45"/>
+      <stop offset="1" stop-color="#242F2C"/>
+    </linearGradient>
+    <radialGradient id="torchGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF9C3A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FF9C3A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="winGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD873" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#FFD873" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".48" r=".72">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".58"/>
+    </radialGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE7B0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==== L0 : tường nền (parallax 0%) ==== -->
+  <g id="L0_tuong">
+    <rect width="1280" height="720" fill="url(#bgWall)"/>
+  </g>
+
+  <!-- ==== L1 : cửa sổ kính màu (parallax 10%) ==== -->
+  <g id="L1_cuaso">
+    <g id="win_1">
+      <ellipse cx="190" cy="250" rx="190" ry="260" fill="url(#winGlow)"/>
+      <rect x="128" y="52" width="124" height="390" rx="62" fill="#0C1412"/>
+      <rect x="136" y="60" width="108" height="374" rx="54" fill="url(#glassA)"/>
+      <g fill="url(#glassB)">
+        <path d="M190,96 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M190,186 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M190,276 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M190,366 l26,30 -26,30 -26,-30 Z"/>
+      </g>
+      <rect x="136" y="150" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="136" y="240" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="136" y="330" width="108" height="8" fill="#0C1412" opacity=".75"/>
+    </g>
+    <g id="win_2">
+      <ellipse cx="398" cy="250" rx="190" ry="260" fill="url(#winGlow)"/>
+      <rect x="336" y="52" width="124" height="390" rx="62" fill="#0C1412"/>
+      <rect x="344" y="60" width="108" height="374" rx="54" fill="url(#glassA)"/>
+      <g fill="url(#glassB)">
+        <path d="M398,96 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M398,186 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M398,276 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M398,366 l26,30 -26,30 -26,-30 Z"/>
+      </g>
+      <rect x="344" y="150" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="344" y="240" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="344" y="330" width="108" height="8" fill="#0C1412" opacity=".75"/>
+    </g>
+    <g id="win_3">
+      <ellipse cx="882" cy="250" rx="190" ry="260" fill="url(#winGlow)"/>
+      <rect x="820" y="52" width="124" height="390" rx="62" fill="#0C1412"/>
+      <rect x="828" y="60" width="108" height="374" rx="54" fill="url(#glassA)"/>
+      <g fill="url(#glassB)">
+        <path d="M882,96 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M882,186 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M882,276 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M882,366 l26,30 -26,30 -26,-30 Z"/>
+      </g>
+      <rect x="828" y="150" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="828" y="240" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="828" y="330" width="108" height="8" fill="#0C1412" opacity=".75"/>
+    </g>
+    <g id="win_4">
+      <ellipse cx="1090" cy="250" rx="190" ry="260" fill="url(#winGlow)"/>
+      <rect x="1028" y="52" width="124" height="390" rx="62" fill="#0C1412"/>
+      <rect x="1036" y="60" width="108" height="374" rx="54" fill="url(#glassA)"/>
+      <g fill="url(#glassB)">
+        <path d="M1090,96 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M1090,186 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M1090,276 l26,34 -26,34 -26,-34 Z"/>
+        <path d="M1090,366 l26,30 -26,30 -26,-30 Z"/>
+      </g>
+      <rect x="1036" y="150" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="1036" y="240" width="108" height="8" fill="#0C1412" opacity=".75"/>
+      <rect x="1036" y="330" width="108" height="8" fill="#0C1412" opacity=".75"/>
+    </g>
+  </g>
+
+  <!-- ==== L2 : vệt sáng đổ từ cửa sổ (parallax 10%) ==== -->
+  <g id="L2_vet_sang">
+    <path d="M150,60 L236,60 L330,470 L96,470 Z" fill="url(#shaft)"/>
+    <path d="M1044,60 L1130,60 L1184,470 L950,470 Z" fill="url(#shaft)"/>
+  </g>
+
+  <!-- ==== L3 : cột đá (parallax 25%) ==== -->
+  <g id="L3_cot">
+    <g fill="#0E1715">
+      <rect x="44" y="0" width="74" height="470"/>
+      <rect x="252" y="0" width="82" height="470"/>
+      <rect x="460" y="0" width="82" height="470"/>
+      <rect x="738" y="0" width="82" height="470"/>
+      <rect x="946" y="0" width="82" height="470"/>
+      <rect x="1162" y="0" width="74" height="470"/>
+    </g>
+    <g fill="#1A2522">
+      <rect x="44" y="0" width="22" height="470"/>
+      <rect x="252" y="0" width="24" height="470"/>
+      <rect x="460" y="0" width="24" height="470"/>
+      <rect x="738" y="0" width="24" height="470"/>
+      <rect x="946" y="0" width="24" height="470"/>
+      <rect x="1162" y="0" width="22" height="470"/>
+    </g>
+    <g fill="url(#gold)" opacity=".85">
+      <rect x="252" y="398" width="82" height="7"/>
+      <rect x="460" y="398" width="82" height="7"/>
+      <rect x="738" y="398" width="82" height="7"/>
+      <rect x="946" y="398" width="82" height="7"/>
+    </g>
+  </g>
+
+  <!-- ==== L4 : cờ treo (parallax 25%) ==== -->
+  <g id="L4_co">
+    <path d="M268,0 h50 v150 l-25,-26 -25,26 Z" fill="#2E7A3E"/>
+    <path d="M268,0 h50 v150 l-25,-26 -25,26 Z" fill="#000" opacity=".12"/>
+    <rect x="268" y="0" width="50" height="10" fill="url(#gold)"/>
+    <path d="M962,0 h50 v150 l-25,-26 -25,26 Z" fill="#2E7A3E"/>
+    <path d="M962,0 h50 v150 l-25,-26 -25,26 Z" fill="#000" opacity=".12"/>
+    <rect x="962" y="0" width="50" height="10" fill="url(#gold)"/>
+  </g>
+
+  <!-- ==== L5 : ngai vàng + vầng hào quang (parallax 40%) ==== -->
+  <g id="L5_ngai">
+    <g id="hao_quang">
+      <circle cx="640" cy="118" r="54" fill="none" stroke="url(#gold)" stroke-width="9"/>
+      <circle cx="640" cy="118" r="30" fill="url(#gold)"/>
+      <g fill="url(#gold)">
+        <path d="M640,20 l14,46 -28,0 Z"/>
+        <path d="M640,216 l14,-46 -28,0 Z"/>
+        <path d="M542,118 l46,14 0,-28 Z"/>
+        <path d="M738,118 l-46,14 0,-28 Z"/>
+        <path d="M571,49 l44,22 -20,20 Z"/>
+        <path d="M709,187 l-44,-22 20,-20 Z"/>
+        <path d="M709,49 l-44,22 20,20 Z"/>
+        <path d="M571,187 l44,-22 -20,-20 Z"/>
+      </g>
+    </g>
+    <rect x="628" y="150" width="24" height="268" fill="url(#gold)"/>
+    <path d="M556,186 h168 a26,26 0 0 1 26,26 v206 h-220 v-206 a26,26 0 0 1 26,-26 Z" fill="url(#stone)"/>
+    <path d="M556,186 h168 a26,26 0 0 1 26,26 v206 h-220 v-206 a26,26 0 0 1 26,-26 Z" fill="#000" opacity=".18"/>
+    <g fill="url(#gold)" opacity=".9">
+      <path d="M640,224 l17,24 -17,24 -17,-24 Z"/>
+      <path d="M640,290 l17,24 -17,24 -17,-24 Z"/>
+      <path d="M640,356 l17,22 -17,22 -17,-22 Z"/>
+    </g>
+    <rect x="530" y="406" width="100" height="64" rx="8" fill="#6E8077"/>
+    <rect x="650" y="406" width="100" height="64" rx="8" fill="#6E8077"/>
+    <rect x="530" y="406" width="100" height="64" rx="8" fill="#000" opacity=".12"/>
+    <rect x="650" y="406" width="100" height="64" rx="8" fill="#000" opacity=".12"/>
+    <path d="M560,396 h160 a14,14 0 0 1 14,14 v14 h-188 v-14 a14,14 0 0 1 14,-14 Z" fill="#2E7A3E"/>
+    <circle cx="566" cy="410" r="11" fill="url(#gold)"/>
+    <circle cx="714" cy="410" r="11" fill="url(#gold)"/>
+    <path d="M566,410 Q640,436 714,410" stroke="url(#gold)" stroke-width="6" fill="none"/>
+  </g>
+
+  <!-- ==== L6 : sàn + bậc + thảm (parallax 60%) ==== -->
+  <g id="L6_san">
+    <rect x="0" y="470" width="1280" height="250" fill="url(#floor)"/>
+    <g id="L6_gach" stroke="#16201D" stroke-width="3" opacity=".55">
+      <path d="M640,470 L-180,720"/><path d="M640,470 L120,720"/><path d="M640,470 L330,720"/>
+      <path d="M640,470 L950,720"/><path d="M640,470 L1160,720"/><path d="M640,470 L1460,720"/>
+      <path d="M0,524 H1280"/><path d="M0,588 H1280"/><path d="M0,668 H1280"/>
+    </g>
+    <path d="M454,470 h372 v36 h-372 Z" fill="#53635C"/>
+    <path d="M454,470 h372 v36 h-372 Z" fill="#000" opacity=".06"/>
+    <path d="M406,506 h468 v42 h-468 Z" fill="#43514A"/>
+    <path d="M454,470 h372 v9 h-372 Z" fill="url(#gold)" opacity=".85"/>
+    <path d="M406,506 h468 v9 h-468 Z" fill="url(#gold)" opacity=".85"/>
+    <path d="M556,470 L724,470 L860,720 L420,720 Z" fill="url(#carpet)"/>
+    <path d="M556,470 L570,470 L450,720 L420,720 Z" fill="url(#gold)" opacity=".75"/>
+    <path d="M710,470 L724,470 L860,720 L830,720 Z" fill="url(#gold)" opacity=".75"/>
+  </g>
+
+  <!-- ==== L7 : đuốc + nến (parallax 70%) ==== -->
+  <g id="L7_duoc">
+    <g id="duoc_trai">
+      <circle cx="300" cy="300" r="140" fill="url(#torchGlow)"/>
+      <rect x="288" y="316" width="24" height="54" rx="6" fill="#3A2A20"/>
+      <path d="M278,312 h44 l-8,-18 h-28 Z" fill="#6E8077"/>
+      <path d="M300,250 c16,20 20,34 20,44 a20,20 0 0 1 -40,0 c0,-14 10,-28 20,-44 Z" fill="#FF7A1E"/>
+      <path d="M300,268 c9,13 12,22 12,28 a12,12 0 0 1 -24,0 c0,-8 6,-18 12,-28 Z" fill="#FFD05A"/>
+    </g>
+    <g id="duoc_phai">
+      <circle cx="980" cy="300" r="140" fill="url(#torchGlow)"/>
+      <rect x="968" y="316" width="24" height="54" rx="6" fill="#3A2A20"/>
+      <path d="M958,312 h44 l-8,-18 h-28 Z" fill="#6E8077"/>
+      <path d="M980,250 c16,20 20,34 20,44 a20,20 0 0 1 -40,0 c0,-14 10,-28 20,-44 Z" fill="#FF7A1E"/>
+      <path d="M980,268 c9,13 12,22 12,28 a12,12 0 0 1 -24,0 c0,-8 6,-18 12,-28 Z" fill="#FFD05A"/>
+    </g>
+    <g id="nen_trai">
+      <rect x="498" y="388" width="14" height="82" rx="4" fill="url(#gold)"/>
+      <ellipse cx="505" cy="470" rx="34" ry="11" fill="url(#gold)"/>
+      <ellipse cx="505" cy="388" rx="26" ry="9" fill="url(#gold)"/>
+      <rect x="486" y="352" width="11" height="36" rx="5" fill="#F3EAD2"/>
+      <rect x="500" y="344" width="11" height="44" rx="5" fill="#F3EAD2"/>
+      <rect x="514" y="356" width="11" height="32" rx="5" fill="#F3EAD2"/>
+      <circle cx="491" cy="348" r="5" fill="#FFCF62"/>
+      <circle cx="505" cy="340" r="5" fill="#FFCF62"/>
+      <circle cx="519" cy="352" r="5" fill="#FFCF62"/>
+    </g>
+    <g id="nen_phai">
+      <rect x="768" y="388" width="14" height="82" rx="4" fill="url(#gold)"/>
+      <ellipse cx="775" cy="470" rx="34" ry="11" fill="url(#gold)"/>
+      <ellipse cx="775" cy="388" rx="26" ry="9" fill="url(#gold)"/>
+      <rect x="756" y="356" width="11" height="32" rx="5" fill="#F3EAD2"/>
+      <rect x="770" y="344" width="11" height="44" rx="5" fill="#F3EAD2"/>
+      <rect x="784" y="352" width="11" height="36" rx="5" fill="#F3EAD2"/>
+      <circle cx="761" cy="352" r="5" fill="#FFCF62"/>
+      <circle cx="775" cy="340" r="5" fill="#FFCF62"/>
+      <circle cx="789" cy="348" r="5" fill="#FFCF62"/>
+    </g>
+  </g>
+
+  <!-- ==== L8 : hạt bụi lơ lửng (parallax 100%) ==== -->
+  <g id="L8_bui" fill="#FFF6DC">
+    <circle cx="206" cy="128" r="2.4" opacity=".7"/>
+    <circle cx="332" cy="226" r="1.8" opacity=".5"/>
+    <circle cx="470" cy="112" r="2.2" opacity=".6"/>
+    <circle cx="596" cy="300" r="1.6" opacity=".45"/>
+    <circle cx="712" cy="168" r="2.6" opacity=".65"/>
+    <circle cx="848" cy="352" r="1.8" opacity=".5"/>
+    <circle cx="936" cy="140" r="2.2" opacity=".6"/>
+    <circle cx="1062" cy="286" r="1.7" opacity=".45"/>
+    <circle cx="1148" cy="196" r="2.5" opacity=".6"/>
+    <circle cx="268" cy="398" r="1.9" opacity=".5"/>
+    <circle cx="420" cy="330" r="2.1" opacity=".55"/>
+    <circle cx="1006" cy="432" r="2.0" opacity=".5"/>
+    <circle cx="132" cy="312" r="1.7" opacity=".45"/>
+    <circle cx="660" cy="92" r="2.0" opacity=".55"/>
+  </g>
+
+  <!-- ==== L9 : vignette (luôn trên cùng) ==== -->
+  <g id="L9_vignette">
+    <rect width="1280" height="720" fill="url(#vig)"/>
+  </g>
+</svg>

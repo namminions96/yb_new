@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 600" width="360" height="600">
+  <title>Cậu bé — nhân vật phụ / phiên bản thiếu niên (flat vector)</title>
+  <defs>
+    <linearGradient id="sh2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="hl2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gShadow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g id="L0_bong">
+    <ellipse cx="180" cy="566" rx="92" ry="16" fill="url(#gShadow2)"/>
+  </g>
+
+  <g id="L2_chan_phai">
+    <path d="M186,404 h34 a16,16 0 0 1 16,16 v98 a14,14 0 0 1 -14,14 h-38 a14,14 0 0 1 -14,-14 v-98 a16,16 0 0 1 16,-16 Z" fill="#4E6B57"/>
+    <path d="M172,520 h60 a14,14 0 0 1 14,14 v10 a10,10 0 0 1 -10,10 h-68 a10,10 0 0 1 -10,-10 v-10 a14,14 0 0 1 14,-14 Z" fill="#6B4A2E"/>
+    <path d="M172,520 h60 a14,14 0 0 1 14,14 v10 a10,10 0 0 1 -10,10 h-68 a10,10 0 0 1 -10,-10 v-10 a14,14 0 0 1 14,-14 Z" fill="url(#sh2)"/>
+  </g>
+  <g id="L2_chan_trai">
+    <path d="M140,404 h34 a16,16 0 0 1 16,16 v98 a14,14 0 0 1 -14,14 h-38 a14,14 0 0 1 -14,-14 v-98 a16,16 0 0 1 16,-16 Z" fill="#5A7A63"/>
+    <path d="M126,520 h60 a14,14 0 0 1 14,14 v10 a10,10 0 0 1 -10,10 h-68 a10,10 0 0 1 -10,-10 v-10 a14,14 0 0 1 14,-14 Z" fill="#7A5736"/>
+    <path d="M126,520 h60 a14,14 0 0 1 14,14 v10 a10,10 0 0 1 -10,10 h-68 a10,10 0 0 1 -10,-10 v-10 a14,14 0 0 1 14,-14 Z" fill="url(#sh2)"/>
+  </g>
+  <rect x="178" y="406" width="6" height="128" rx="3" fill="#3C5444" opacity=".5"/>
+
+  <g id="L3_than">
+    <path d="M128,236 L232,236 C238,288 240,350 239,412 L121,412 C120,350 122,288 128,236 Z" fill="#EDE3CC"/>
+    <path d="M128,236 L232,236 C238,288 240,350 239,412 L121,412 C120,350 122,288 128,236 Z" fill="url(#hl2)"/>
+    <path d="M128,236 L232,236 C238,288 240,350 239,412 L121,412 C120,350 122,288 128,236 Z" fill="url(#sh2)"/>
+    <path d="M152,238 L180,268 L208,238 L196,234 L180,250 L164,234 Z" fill="#D8CCB0"/>
+    <path d="M122,378 h118 a8,8 0 0 1 8,8 v12 a8,8 0 0 1 -8,8 h-118 a8,8 0 0 1 -8,-8 v-12 a8,8 0 0 1 8,-8 Z" fill="#6B4A2E"/>
+    <rect x="166" y="380" width="28" height="18" rx="4" fill="#C9A24A"/>
+  </g>
+
+  <g id="L5_tay_trai">
+    <path d="M100,254 h30 a15,15 0 0 1 15,15 v104 a15,15 0 0 1 -15,15 h-30 a15,15 0 0 1 -15,-15 v-104 a15,15 0 0 1 15,-15 Z" fill="#DFD3B8"/>
+    <path d="M100,254 h30 a15,15 0 0 1 15,15 v104 a15,15 0 0 1 -15,15 h-30 a15,15 0 0 1 -15,-15 v-104 a15,15 0 0 1 15,-15 Z" fill="url(#sh2)"/>
+    <ellipse cx="115" cy="402" rx="21" ry="23" fill="#E8B78C"/>
+    <ellipse cx="115" cy="402" rx="21" ry="23" fill="url(#sh2)"/>
+  </g>
+  <g id="L5_tay_phai">
+    <path d="M230,254 h30 a15,15 0 0 1 15,15 v104 a15,15 0 0 1 -15,15 h-30 a15,15 0 0 1 -15,-15 v-104 a15,15 0 0 1 15,-15 Z" fill="#DFD3B8"/>
+    <path d="M230,254 h30 a15,15 0 0 1 15,15 v104 a15,15 0 0 1 -15,15 h-30 a15,15 0 0 1 -15,-15 v-104 a15,15 0 0 1 15,-15 Z" fill="url(#sh2)"/>
+    <ellipse cx="245" cy="402" rx="21" ry="23" fill="#E8B78C"/>
+    <ellipse cx="245" cy="402" rx="21" ry="23" fill="url(#sh2)"/>
+  </g>
+
+  <g id="L7_dau">
+    <path d="M180,60 C236,60 272,102 272,156 C272,210 236,244 180,244 C124,244 88,210 88,156 C88,102 124,60 180,60 Z" fill="#F0C49C"/>
+    <path d="M180,60 C236,60 272,102 272,156 C272,210 236,244 180,244 C124,244 88,210 88,156 C88,102 124,60 180,60 Z" fill="url(#sh2)"/>
+    <g id="L7_toc">
+      <path d="M180,54 C240,54 276,96 274,146 C268,128 252,120 236,124 C228,104 204,96 180,98 C156,96 132,104 124,124 C108,120 92,128 86,146 C84,96 120,54 180,54 Z" fill="#3A2A22"/>
+      <path d="M180,54 C240,54 276,96 274,146 C268,128 252,120 236,124 C228,104 204,96 180,98 C156,96 132,104 124,124 C108,120 92,128 86,146 C84,96 120,54 180,54 Z" fill="url(#hl2)"/>
+    </g>
+    <g id="L7_mat">
+      <ellipse cx="152" cy="162" rx="26" ry="30" fill="#FFFFFF"/>
+      <ellipse cx="208" cy="162" rx="26" ry="30" fill="#FFFFFF"/>
+      <circle cx="156" cy="166" r="11" fill="#2A2320"/>
+      <circle cx="204" cy="166" r="11" fill="#2A2320"/>
+      <circle cx="160" cy="161" r="4" fill="#FFFFFF"/>
+      <circle cx="208" cy="161" r="4" fill="#FFFFFF"/>
+      <path d="M128,146 Q152,132 176,146" stroke="#3A2A22" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M184,146 Q208,132 232,146" stroke="#3A2A22" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M166,206 Q180,218 194,206" stroke="#B2705A" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="116" cy="192" rx="13" ry="9" fill="#E8907A" opacity=".45"/>
+    <ellipse cx="244" cy="192" rx="13" ry="9" fill="#E8907A" opacity=".45"/>
+  </g>
+</svg>
