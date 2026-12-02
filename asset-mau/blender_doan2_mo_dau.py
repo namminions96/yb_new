@@ -479,62 +479,52 @@ def setup_compositor(scene):
     """
     if hasattr(scene, "compositing_node_group"):
         tree = bpy.data.node_groups.new("HauKy", "CompositorNodeTree")
-        tree.interface.new_socket("Image", in_out="INPUT", socket_type="NodeSocketColor")
-        tree.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
-        src = tree.nodes.new("NodeGroupInput");  src.location = (-560, 0)
-        dst = tree.nodes.new("NodeGroupOutput"); dst.location = (460, 0)
         scene.compositing_node_group = tree
     else:
         scene.use_nodes = True
         tree = scene.node_tree
         tree.nodes.clear()
-        src = tree.nodes.new("CompositorNodeRLayers");  src.location = (-560, 0)
-        dst = tree.nodes.new("CompositorNodeComposite"); dst.location = (460, 0)
-    src_out, dst_in = src.outputs[0], dst.inputs[0]
+
+    # Nguồn ảnh. Render Layers vẫn là node đúng kể cả khi compositor đã chuyển
+    # thành node group ở Blender 5.x — Group Input KHÔNG được nối với kết quả
+    # render, nó chỉ trả về màu mặc định 0.8 xám, nên nếu dùng nhầm thì mọi
+    # frame sẽ phẳng lì một màu.
+    try:
+        src = tree.nodes.new("CompositorNodeRLayers")
+    except Exception:
+        tree.interface.new_socket("Image", in_out="INPUT", socket_type="NodeSocketColor")
+        src = tree.nodes.new("NodeGroupInput")
+    src.location = (-560, 0)
+
+    try:
+        dst = tree.nodes.new("CompositorNodeComposite")
+    except Exception:
+        tree.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+        dst = tree.nodes.new("NodeGroupOutput")
+    dst.location = (460, 0)
+
+    src_out = src.outputs["Image"] if "Image" in src.outputs else src.outputs[0]
+    dst_in = dst.inputs["Image"] if "Image" in dst.inputs else dst.inputs[0]
+    print("[i] Compositor: nguon =", src.bl_idname, "| dich =", dst.bl_idname)
 
     # --- Quầng sáng mềm quanh mọi nguồn sáng ---
+    # CẢNH BÁO API: ở Blender <= 4.4 các tham số của Glare là PROPERTY
+    # (glare_type, quality, threshold, size). Từ Blender 5.0 chúng thành SOCKET
+    # (Type, Quality, Threshold, Size, Strength...). Code cũ kiểm tra hasattr()
+    # nên bỏ qua im lặng và node chạy bằng giá trị mặc định.
     glare = tree.nodes.new("CompositorNodeGlare")
     glare.location = (-300, 0)
     _set_many(glare, [("glare_type", "FOG_GLOW"), ("quality", "HIGH"),
                       ("mix", -0.72), ("threshold", 0.85), ("size", 8)])
-    _set_sockets(glare, [("Strength", 0.16), ("Highlights Threshold", 0.85),
-                         ("Size", 0.55), ("Saturation", 1.0)])
-
-    # --- Vignette: ellipse mask làm mờ rồi nhân vào ảnh ---
-    ellipse = tree.nodes.new("CompositorNodeEllipseMask")
-    ellipse.location = (-560, -300)
-    _set_many(ellipse, [("width", 1.25), ("height", 1.35)])
-    blur = tree.nodes.new("CompositorNodeBlur")
-    blur.location = (-300, -300)
-    _set_many(blur, [("size_x", 220), ("size_y", 220), ("use_relative", False)])
-
-    mix = None
-    for ident in ("CompositorNodeMixRGB", "CompositorNodeMix"):
-        try:
-            mix = tree.nodes.new(ident)
-            break
-        except Exception:
-            continue
-    if mix is None:
-        tree.links.new(glare.outputs["Image"], dst_in)
-        return
-    mix.location = (180, 0)
-    _set_many(mix, [("data_type", "RGBA"), ("blend_type", "MULTIPLY")])
-
-    # Tên socket khác nhau giữa MixRGB (Fac/Image/Image) và Mix (Factor/A/B)
-    fac = "Fac" if "Fac" in mix.inputs else "Factor"
-    _set_sockets(mix, [(fac, 0.62)])
-    a_idx, b_idx = (1, 2) if fac == "Fac" else (6, 7)
-    try:
-        in_a, in_b = mix.inputs[a_idx], mix.inputs[b_idx]
-    except Exception:
-        in_a, in_b = mix.inputs[-2], mix.inputs[-1]
+    _set_sockets(glare, [("Type", "FOG_GLOW"), ("Quality", "HIGH"),
+                         ("Threshold", 0.9), ("Strength", 0.22),
+                         ("Size", 0.42), ("Saturation", 1.0)])
 
     tree.links.new(src_out, glare.inputs["Image"])
-    tree.links.new(ellipse.outputs["Mask"], blur.inputs["Image"])
-    tree.links.new(glare.outputs["Image"], in_a)
-    tree.links.new(blur.outputs[0], in_b)
-    tree.links.new(mix.outputs[0], dst_in)
+    tree.links.new(glare.outputs["Image"], dst_in)
+    # Vignette KHÔNG làm ở đây. Node EllipseMask + Mix đổi cách đánh số socket
+    # qua từng đời Blender và rất dễ âm thầm cho ra khung phẳng một màu.
+    # Vignette 25% được áp ở bước ghép video bằng ffmpeg, xem ghep-video.py.
 
 
 # =============================================================================
