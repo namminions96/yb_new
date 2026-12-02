@@ -8,6 +8,12 @@ sẵn asset + script để sản xuất hàng loạt.
 
 ## Có gì trong repo
 
+### 0. Kế hoạch sản xuất
+
+**[CHIEN-DICH-KENH-MOI.md](CHIEN-DICH-KENH-MOI.md)** — kế hoạch cho giai đoạn làm video
+đăng kênh mới, bắt đầu 03/12/2026: chọn format, bài toán khối lượng suy ra từ nhịp cut
+đo được, thư viện còn thiếu gì, lộ trình ba giai đoạn, và năm quyết định đang chờ.
+
 ### 1. Bản phân tích
 
 **[PHAN-TICH-VISUAL-2-VIDEO.md](PHAN-TICH-VISUAL-2-VIDEO.md)** — phân tích visual chi tiết hai
