@@ -1,36 +1,62 @@
 # Chiến dịch kênh YouTube mới
 
-Tài liệu kế hoạch cho giai đoạn sản xuất, bắt đầu **03/12/2026**.
+Kế hoạch sản xuất, bắt đầu **03/12/2026**.
 
-Mọi con số về nhịp dựng và khối lượng trong tài liệu này lấy từ
+Mọi con số về nhịp dựng và khối lượng lấy từ
 [bản phân tích hai video tham chiếu](PHAN-TICH-VISUAL-2-VIDEO.md), đo bằng ffmpeg
 chứ không ước lượng. Chỗ nào là giả định thì ghi rõ là giả định.
+
+---
+
+## 0. Quyết định đã chốt (02/12/2026)
+
+| | |
+|---|---|
+| **Định dạng** | Dạng "The ENTIRE History Of X" — kể trọn lịch sử một nhân vật |
+| **Ngôn ngữ** | Tiếng Anh |
+| **Thời lượng tập** | 8–10 phút |
+| **Tần suất** | 1 tập / tuần |
+| **Phong cách** | Hướng B — motion graphics, vector phẳng không outline |
+
+Hai hệ quả tốt của bộ quyết định này:
+
+- Video tham chiếu `The ENTIRE History Of DOCTOR DOOM` **cũng là tiếng Anh và
+  cùng định dạng**, nên shot trung vị 1,83 giây và nhịp 23–36 cut/phút áp dụng
+  trực tiếp, không phải quy đổi theo tốc độ thoại.
+- Toàn bộ asset đã dựng (vector phẳng, lãnh chúa, lâu đài, phòng ngai vàng) đúng
+  hướng, không phải bỏ đi cái nào.
+
+Hai thứ cần biết trước khi bắt đầu:
+
+- **Giọng đọc tiếng Anh là dependency mới.** Nhịp 1 tập/tuần nghĩa là cần giọng
+  đọc đều đặn mỗi tuần. Tự đọc, thuê, hay dùng TTS — chưa chốt, xem mục 8.
+- **Mảng này đông kênh lớn** và chủ yếu nói về nhân vật thuộc bản quyền Marvel/DC.
+  Dạng bình luận, kể lại thì các kênh lớn vẫn làm bình thường, nhưng cần biết
+  trước là có rủi ro khiếu nại bản quyền và khó thương mại hoá.
 
 ---
 
 ## 1. Điểm xuất phát
 
 Kênh mới hoàn toàn: chưa có video nào, chưa có dữ liệu khán giả, chưa có thư viện
-asset tích luỹ. Điều này đổi cách ra quyết định ở hai chỗ:
+asset tích luỹ.
 
-- **Không có số liệu retention của chính mình** để dựa vào. Vì vậy tạm mượn nhịp
-  dựng đã đo được từ các kênh cùng định dạng, rồi hiệu chỉnh sau 3–5 tập đầu khi
-  đã có dữ liệu thật.
-- **Mỗi asset dựng ra lần đầu đều là chi phí chìm.** Tập một luôn đắt nhất. Mục
-  tiêu của giai đoạn đầu không phải là tập hay nhất mà là **rút ngắn chi phí tập
-  thứ hai**.
+- **Không có số liệu retention của chính mình.** Tạm mượn nhịp dựng đo được từ
+  kênh cùng định dạng, hiệu chỉnh sau 3–5 tập đầu.
+- **Mỗi asset dựng lần đầu là chi phí chìm.** Tập một luôn đắt nhất. Mục tiêu của
+  giai đoạn đầu không phải tập hay nhất mà là **rút ngắn chi phí tập thứ hai**.
 
-Đã có sẵn khi bắt đầu:
+Đã có sẵn:
 
 | Thứ | Trạng thái |
 |---|---|
 | Bản phân tích định lượng hai video tham chiếu | Xong |
 | Hệ màu thương hiệu (8 mã hex, có vai trò) | Xong |
 | Nhân vật chính tách lớp, rig được | Xong |
-| 4 biến thể màu sinh tự động từ nhân vật gốc | Xong |
-| Nhân vật phụ (cậu bé) | Xong |
-| Bối cảnh hoàn chỉnh | 2 (phòng ngai vàng, thung lũng mở đầu) |
-| Thư viện module bối cảnh | 24 module |
+| Biến thể màu sinh tự động | 4 |
+| Nhân vật phụ | 1 |
+| Bối cảnh hoàn chỉnh | 2 |
+| Thư viện module bối cảnh | 24 |
 | Kit biểu cảm | 8 mắt người, 4 mắt mặt nạ, 8 khẩu hình |
 | Script dựng scene 3D Blender | Xong, đã render thật |
 | Script tự động hoá camera trong AE | Viết xong, **chưa chạy thử** |
@@ -38,83 +64,102 @@ asset tích luỹ. Điều này đổi cách ra quyết định ở hai chỗ:
 
 ---
 
-## 2. Chọn format
-
-Hai video tham chiếu đại diện hai trường phái đối lập. Đây là quyết định đầu tiên
-và nó chi phối mọi thứ phía sau.
-
-| | **Hướng A** — hài, nhân vật dẫn dắt | **Hướng B** — kể chuyện, motion graphics |
-|---|---|---|
-| Thời lượng điển hình | 5 phút | 20–24 phút |
-| Shot trung vị | 2,50 s | **1,83 s** |
-| Nhịp cut | 17–27 / phút | 23–36 / phút, rất đều |
-| Camera tĩnh hoàn toàn | **73 %** shot | 15 % shot |
-| Frame đứng im | 62 % | 1 % |
-| Số bối cảnh | **1** cho cả video | 60–80 |
-| Art | Vẽ tay, line dày, cel-shading | Vector phẳng, không outline |
-| Chi phí dồn vào | Thiết kế nhân vật, kịch bản hài | Bối cảnh, chuyển động camera |
-| Claude hỗ trợ được | Kịch bản, nhịp dựng, tự động hoá | **Cả asset lẫn pipeline** |
-
-### Khuyến nghị: đi hướng B
-
-Ba lý do:
-
-1. **Toàn bộ asset đã dựng đều theo hướng B** — vector phẳng, không outline,
-   shading gradient. Chuyển sang hướng A nghĩa là bỏ đi và vẽ lại bằng tay.
-2. **Hướng A bắt buộc phải có hoạ sĩ vẽ tay.** Claude không tạo được ảnh raster.
-   Hướng B thì Claude sinh được asset trực tiếp bằng SVG, đó là chênh lệch rất
-   lớn về tốc độ ra tập.
-3. **Hướng A sống bằng kịch bản hài**, thứ khó nhất và khó dự đoán nhất. Hướng B
-   sống bằng tư liệu và nhịp dựng, hai thứ có quy trình rõ ràng.
-
-Phần còn lại của tài liệu giả định đi hướng B.
-
----
-
-## 3. Bài toán khối lượng
+## 2. Bài toán khối lượng
 
 Công thức: `số shot ≈ thời lượng (giây) / shot trung vị`.
 
-Với shot trung vị 1,83 giây đo được từ video tham chiếu:
+Với tập 9 phút (540 giây) và shot trung vị 1,83 giây:
 
-| Thời lượng tập | Số shot cần | Số bối cảnh ước tính |
+| | Mỗi tập | Mỗi tuần |
 |---|---|---|
-| 8 phút | ~260 | 12–16 |
-| 10 phút | ~330 | 15–20 |
-| 15 phút | ~490 | 22–30 |
-| 20 phút | ~655 | 30–40 |
+| Số shot | **~295** | ~295 |
+| Số bối cảnh xuất hiện | ~26 | — |
+| Bối cảnh **mới** phải dựng | tập 1: ~24 · tập 10: ~8 | giảm dần |
 
 Số bối cảnh suy ra từ tỉ lệ của video tham chiếu: 60–80 bối cảnh cho 24 phút,
-tức khoảng **một bối cảnh cho mỗi 20–25 giây**. Mỗi bối cảnh được tái sử dụng
-qua nhiều shot bằng cách đổi cỡ cảnh và góc máy.
+tức **một bối cảnh cho mỗi 20–25 giây**.
 
-**Đề xuất cho tập đầu: 8–10 phút.** Đủ dài để định hình format, đủ ngắn để không
-chết chìm ở tập một. Nâng dần thời lượng khi thư viện bối cảnh dày lên.
+### Nhịp 1 tập/tuần có khả thi không
 
-### Vì sao con số này quan trọng
+Thẳng thắn: **ở tập 1–3 thì không**, và kế hoạch phải thừa nhận điều đó thay vì
+giả vờ ngược lại.
 
-330 shot không phải là 330 lần dựng. Nếu có 15 bối cảnh và 8 nhân vật, phần lớn
-công việc là **ghép lại và đổi góc máy**, không phải dựng mới. Nhưng nếu không có
-thư viện thì 330 shot đúng là 330 lần dựng, và tập đó sẽ không bao giờ xong.
+295 shot không phải 295 lần dựng. Khi thư viện đủ dày, phần lớn công việc là ghép
+lại và đổi góc máy — script camera lo phần chuyển động, mỗi shot chỉ còn là chọn
+bối cảnh, đặt nhân vật, chọn cỡ cảnh. Nhưng khi thư viện mới có 2 bối cảnh thì
+295 shot đúng là 295 lần dựng, và tập đó sẽ không ra kịp một tuần.
 
-Đây là lý do thư viện module phải đi trước, không đi sau.
+Cách duy nhất để nhịp tuần chạy được là **tách việc xây thư viện ra khỏi việc làm
+tập**, và **tích luỹ đệm trước khi đăng tập đầu tiên**. Xem lộ trình ở mục 4.
 
 ---
 
-## 4. Thư viện còn thiếu gì
+## 3. Thư viện còn thiếu gì
 
-Để ra một tập 10 phút theo ước tính trên, cần khoảng 15–20 bối cảnh. Hiện có 2.
+Định dạng "ENTIRE History" có một thuận lợi lớn: các tập dùng lại bối cảnh rất
+nhiều. Gần như tập nào cũng có phòng thí nghiệm, thành phố, vũ trụ, nơi quyền lực,
+cảnh chiến đấu, cảnh hồi tưởng tuổi thơ. Dựng kỹ một lần thì dùng được nhiều năm.
 
-Nhưng không phải dựng 18 bối cảnh từ đầu — có 24 module ghép được. Việc cần làm:
+Cần bổ sung trước khi làm tập đầu:
 
-- **Bổ sung module theo đề tài của tập đầu.** Thư viện hiện thiên về kiến trúc
-  trung cổ và nội thất. Nếu tập đầu có cảnh hiện đại, vũ trụ, hay thiên nhiên thì
-  phải thêm module nhóm đó trước.
-- **Dựng 15–20 bối cảnh bằng cách ghép module**, mỗi cái là một file SVG chỉ gồm
-  các thẻ `<use>` xếp theo thứ tự lớp parallax.
-- **Thêm nhân vật phụ** bằng script biến thể màu — chi phí gần như bằng không.
-- **Chốt danh sách shot cần Blender.** Theo tỉ lệ của video tham chiếu, khoảng
-  6–10 shot trên 20 phút thật sự cần 3D. Với tập 10 phút thì là **3–5 shot**.
+- **Module nhóm hiện đại và khoa học viễn tưởng.** Thư viện hiện thiên hẳn về
+  trung cổ. Cần: nội thất phòng thí nghiệm, bảng điều khiển, toà nhà thành phố,
+  phi thuyền, cổng không gian, mảnh vỡ, hiệu ứng năng lượng.
+- **Bối cảnh lõi dùng chung cho mọi tập** — khoảng 12–15 cái, dựng bằng cách ghép
+  module: phòng thí nghiệm, phố thành phố, toà soạn/tin tức, vũ trụ, hành tinh,
+  đống đổ nát, nơi quyền lực, phòng ngủ tuổi thơ, nghĩa địa, chiều không gian khác.
+- **Bộ nhân vật archetype** sinh bằng script biến thể: anh hùng, phản diện, nhà
+  khoa học, dân thường, quân lính. Chi phí gần như bằng không.
+- **Mẫu lower-third và nhãn tên nhân vật** kiểu chữ thường kèm mũi tên vẽ tay —
+  đúng cách video tham chiếu làm.
+
+---
+
+## 4. Lộ trình
+
+### Giai đoạn 0 — Xây nền (tuần 1–3, chưa đăng gì)
+
+Mục tiêu duy nhất: làm cho tập thứ tư trở đi rẻ.
+
+1. Viết **shot list tập 1 và tập 2** trước. Đây là thứ duy nhất cho biết cần
+   module nhóm nào, tránh dựng thừa.
+2. Bổ sung thư viện module theo hai shot list đó, nhắm tới **~40 module**.
+3. Dựng **12–15 bối cảnh lõi** bằng cách ghép module.
+4. Sinh bộ nhân vật archetype.
+5. **Chạy thử `ae_camera_auto.jsx` trên 2–3 comp** trước khi áp cho cả tập.
+6. Dựng tập 1 trọn vẹn, **bấm giờ từng bước**.
+
+Số liệu bấm giờ ở bước 6 quan trọng hơn bản thân tập 1. Nó cho biết nhịp tuần có
+thật sự khả thi không, và bước nào đang ngốn thời gian.
+
+### Giai đoạn 1 — Tích luỹ đệm (tuần 4–6)
+
+Làm tập 2 và 3 mà chưa đăng. Khi có **3 tập trong kho** thì bắt đầu đăng mỗi tuần
+một tập. Đệm này là thứ giữ cho nhịp tuần không gãy ở tuần đầu tiên gặp sự cố.
+
+Trong giai đoạn này, thời gian mỗi tập phải giảm rõ rệt so với tập 1. Nếu không
+giảm, vấn đề nằm ở quy trình chứ không ở tay nghề — quay lại xem bước nào chưa
+được tự động hoá.
+
+### Giai đoạn 2 — Chạy nhịp tuần (từ tuần 7)
+
+Đăng mỗi tuần, luôn giữ đệm tối thiểu 2 tập. Sau mỗi tập ghi lại:
+
+- Bao nhiêu bối cảnh dùng lại, bao nhiêu dựng mới
+- Thời gian thực tế từng bước
+- Nhịp cut thực tế so với kế hoạch
+
+Sau tập 3–5 sẽ có dữ liệu retention thật. Lúc đó **đo lại chính video của mình**
+bằng `phan_tich_video.py` và so với video tham chiếu, xem chỗ nào lệch.
+
+Nếu đệm tụt xuống dưới 2 tập trong hai tuần liên tiếp, **hạ thời lượng tập xuống
+6–7 phút** thay vì bỏ tuần đăng. Nhịp đăng đều quan trọng hơn độ dài.
+
+### Giai đoạn 3 — Mở rộng
+
+Khi mỗi tập hầu như không phải dựng bối cảnh mới, nâng thời lượng lên 15–20 phút.
+Đây cũng là lúc color-scripting theo chương trở nên quan trọng: video tham chiếu
+đổi hẳn bảng màu mỗi 2–4 phút, và đó là cơ chế chống chán chính ở định dạng dài.
 
 ---
 
@@ -127,53 +172,28 @@ Nhưng không phải dựng 18 bối cảnh từ đầu — có 24 module ghép 
 | Ghép bối cảnh từ module | Claude → SVG | Thẻ `<use>`, xếp theo lớp parallax |
 | Rig nhân vật, lip-sync | After Effects | RubberHose 3 |
 | Chuyển động camera hàng loạt | AE + script JSX | `ae_camera_auto.jsx` |
-| Shot chuyển động cao | Blender | `blender_doan2_mo_dau.py` làm mẫu |
+| Shot chuyển động cao | Blender | 3–5 shot mỗi tập |
 | Ghép, grade, vignette, render | ffmpeg | `ghep-video.py` |
 
-**Ràng buộc đã biết:** máy hiện tại có Blender 5.3 và Python nhưng **không có
-After Effects**. Nghĩa là mọi thứ viết cho Blender kiểm chứng được bằng render
-thật, còn script JSX chỉ kiểm tra được cú pháp cho tới khi chạy trên máy có AE.
+**Ràng buộc:** máy hiện tại có Blender 5.3 và Python nhưng **không có After
+Effects**. Script Blender kiểm chứng được bằng render thật; script JSX chỉ kiểm
+tra được cú pháp cho tới khi chạy trên máy có AE.
 
 ---
 
-## 6. Lộ trình
+## 6. Nhân vật dẫn chuyện
 
-### Giai đoạn 0 — Quyết định (trước khi dựng gì thêm)
+Định dạng này không cần nhân vật dẫn chuyện cố định — video tham chiếu chỉ có
+giọng đọc, nhân vật chính đổi theo từng tập. Đề xuất:
 
-Năm quyết định dưới đây chặn mọi việc phía sau. Xem mục 8.
+- **Không dựng narrator riêng.** Tiết kiệm và đúng định dạng.
+- **Lãnh Chúa đã dựng trở thành asset archetype** "kẻ thống trị mặc giáp", dùng
+  lại cho bất kỳ nhân vật nào hợp hình, đổi màu bằng script.
+- **Nhận diện kênh nằm ở intro và bảng màu**, không ở một nhân vật. Một intro
+  3–4 giây dùng lại mọi tập, dựng một lần bằng Blender.
 
-### Giai đoạn 1 — Tập đầu tiên
-
-Thứ tự này cố ý: mỗi bước quyết định khối lượng của bước sau.
-
-1. **Shot list có timecode** cho cả tập, nhịp 25–30 cut/phút. Đây là thứ duy nhất
-   cho biết cần bao nhiêu bối cảnh và nhân vật.
-2. **Rà thư viện theo shot list** — liệt kê module còn thiếu, bổ sung một lần.
-3. **Dựng bối cảnh** bằng cách ghép module.
-4. **Sinh nhân vật phụ** bằng script biến thể.
-5. **Rig trong AE**, chạy script camera cho toàn bộ comp.
-6. **Dựng 3–5 shot Blender.**
-7. **Ghép, grade, render.**
-
-Ở bước 1, nếu thấy số bối cảnh vượt quá sức thì **cắt thời lượng tập**, đừng cắt
-nhịp cut. Nhịp cut thưa là thứ người xem cảm nhận được ngay; tập ngắn hơn thì không.
-
-### Giai đoạn 2 — Ổn định nhịp (tập 2 đến 5)
-
-Mục tiêu là thời gian mỗi tập giảm dần. Sau mỗi tập, ghi lại:
-
-- Bao nhiêu bối cảnh dùng lại được, bao nhiêu phải dựng mới
-- Bước nào tốn thời gian nhất ngoài dự kiến
-- Nhịp cut thực tế so với kế hoạch
-
-Sau tập 3–5 sẽ có dữ liệu retention thật. Lúc đó **đo lại chính video của mình**
-bằng `phan_tich_video.py` và so với video tham chiếu, xem chỗ nào lệch.
-
-### Giai đoạn 3 — Mở rộng
-
-Khi mỗi tập không còn phải dựng bối cảnh mới nhiều, nâng thời lượng lên 15–20 phút.
-Đây cũng là lúc color-scripting theo chương trở nên quan trọng: video tham chiếu
-đổi hẳn bảng màu mỗi 2–4 phút, và đó là cơ chế chống chán chính ở định dạng dài.
+Nếu muốn có mascot riêng thì nói, nhưng mình khuyên để sau tập 5, khi đã biết
+kênh đi về đâu.
 
 ---
 
@@ -181,25 +201,22 @@ Khi mỗi tập không còn phải dựng bối cảnh mới nhiều, nâng th�
 
 | Rủi ro | Mức | Xử lý |
 |---|---|---|
-| Script AE chưa từng chạy thật | Cao | Chạy thử trên 2–3 comp trước khi áp cho cả tập |
-| Ước tính khối lượng mượn từ kênh khác | Trung bình | Hiệu chỉnh sau tập đầu bằng số liệu thật |
-| Thư viện module lệch đề tài | Trung bình | Rà theo shot list trước khi dựng bối cảnh |
+| Nhịp 1 tập/tuần quá gấp cho giai đoạn đầu | **Cao** | Tích luỹ đệm 3 tập trước khi đăng; hạ thời lượng thay vì bỏ tuần |
+| Chưa có giọng đọc tiếng Anh ổn định | **Cao** | Chốt phương án trước khi dựng tập 1 |
+| Script AE chưa từng chạy thật | Cao | Chạy thử trên 2–3 comp trước khi áp cả tập |
+| Ước tính khối lượng mượn từ kênh khác | Trung bình | Bấm giờ tập 1 rồi hiệu chỉnh |
+| Thư viện lệch hẳn về trung cổ | Trung bình | Bổ sung nhóm hiện đại ở giai đoạn 0 |
+| Bản quyền nhân vật Marvel/DC | Trung bình | Biết trước; cân nhắc xen kẽ nhân vật thần thoại hoặc lịch sử |
 | API Blender đổi giữa các bản | Trung bình | Bẫy đã biết ghi ở `.claude/skills/video-style-pipeline/references/blender.md` |
-| Ổ C chỉ còn ~22 GB | Thấp | PNG sequence chiếm chỗ nhanh; xoá sau khi ghép xong |
+| Ổ C chỉ còn ~22 GB | Thấp | PNG sequence chiếm chỗ nhanh; xoá sau khi ghép |
 
-Một rủi ro không ghi được thành bảng: **dựng thừa asset không dùng tới**. Cách
-phòng duy nhất là shot list đi trước thư viện, không làm ngược lại.
+Rủi ro không ghi thành bảng được: **dựng thừa asset không dùng tới**. Cách phòng
+duy nhất là shot list đi trước thư viện.
 
 ---
 
-## 8. Quyết định đang chờ
+## 8. Còn chờ quyết định
 
-Năm thứ này chưa có câu trả lời, và không có chúng thì không lập được shot list:
-
-1. **Đề tài kênh.** Quyết định luôn nhóm module bối cảnh cần bổ sung.
-2. **Ngôn ngữ.** Tiếng Việt hay tiếng Anh — ảnh hưởng tới tốc độ thoại, do đó
-   ảnh hưởng trực tiếp tới số shot cho cùng một lượng nội dung.
-3. **Thời lượng tập mục tiêu.** Đề xuất 8–10 phút cho tập đầu.
-4. **Tần suất đăng.** Quyết định ngân sách thời gian cho mỗi tập.
-5. **Nhân vật dẫn chuyện.** Dùng nhân vật đã dựng, hay kênh cần một nhân vật
-   nhận diện riêng.
+1. **Giọng đọc tiếng Anh** — tự đọc, thuê, hay TTS. Chặn việc dựng tập 1.
+2. **Nhân vật của tập đầu tiên.** Quyết định nhóm module cần bổ sung trước nhất.
+3. **Tên kênh và intro.**
